@@ -6,7 +6,7 @@
 - Technology: HTML/CSS/JavaScript
 - Active file at refresh: pages/portfolio.html
 - Local code graph: 12 files · 12 edges · 0 matched flows
-- Refreshed: 2026-11-27T11:56:27.048Z
+- Refreshed: 2026-11-30T05:44:39.292Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static

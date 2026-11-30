@@ -5,7 +5,7 @@
 - Indexed source files: 12
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-11-27T11:56:27.043Z
+- Updated: 2026-11-30T05:44:39.289Z
 
 ## Dependency edges
 - IMPORT pages/portfolio.html -> styles.css, script.js
@@ -37,4 +37,4 @@
 - UI pages/deatilspage/Events & Exhibitions.html: .detail-page, .personalised-inputs-page, .category-loader-page
 - UI pages/deatilspage/Personalised Inputs.html: #icon-chevron, #icon-arrow, #icon-medical, #icon-stethoscope, #icon-gift, #icon-handshake, #icon-diamond, #icon-calendar, #icon-layers, #icon-users, #icon-bulb, #icon-gear, #icon-truck, #icon-target
 - UI pages/industries.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-diamond, #icon-handshake, #icon-calendar, #icon-megaphone, #icon-layers
-- UI pages/industry-detail.html: #industry-detail-nav, #detailBreadcrumb, #detailTitle, #detailIntro, #detailCta, #detailHeroImage, #detailHeadingIndustry, #detailRequirements, #detailSolution, #detailServices, .industry-detail-page, .site-header, .container, .nav-wrap
+- UI pages/industry-detail.html: #industry-detail-nav, #detailBreadcrumb, #detailEyebrow, #detailTitle, #detailHeroIntro, #detailHeroCta, #detailHeroImage, #detailHeroCaption, #detailPromise, #detailIntro, #detailIntroSupport, #detail-services, #detailHeadingIndustry, #detailOfferLead

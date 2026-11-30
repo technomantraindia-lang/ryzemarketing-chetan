@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-11-27T11:56:26.944Z",
-  "reason": "files deleted",
+  "builtAt": "2026-11-30T05:44:50.510Z",
+  "reason": "startup",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 17,
-    "rescanned": 13,
+    "reused": 22,
+    "rescanned": 8,
     "skipped": 0
   },
   "files": [
@@ -52,29 +52,29 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 1987,
-      "mtimeMs": 1795761760448.745,
-      "hash": "4a98d6d232378b6f6ca5ee4ee8f09454e934f7c6591f4ef4cd81e5a3c5f2c624",
+      "size": 2107,
+      "mtimeMs": 1796017479303.1565,
+      "hash": "2d3ecd6c3d843bf6d4f7a5fd677fee53cff276f1617706a43f37fe35b8971cb4",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
-      "size": 2815,
-      "mtimeMs": 1795761760448.745,
-      "hash": "f8afad0e9b0227e786c773775c06e1244b1ca5cb618d99edc3445c8ccad8f0f1",
+      "size": 3421,
+      "mtimeMs": 1796017479289.618,
+      "hash": "3ec711f320de982bda539965ae8cd968b3584a0c70688983a15f906a442f98a0",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
-      "size": 708,
-      "mtimeMs": 1795761760155.4414,
-      "hash": "7e093e118c0b825759e77e8e5032cd0ae0cbf400615154262687291f6ba42fe0",
+      "size": 709,
+      "mtimeMs": 1795780587064.1267,
+      "hash": "c1fa75c3d1536234c09ad6e9fae1fdf5ed59c31933616559b0d4fe7a0f406fb7",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
       "size": 2476,
-      "mtimeMs": 1795770213166.3774,
+      "mtimeMs": 1796017490224.3535,
       "hash": "cb12b9ceb486e6351414231fbed492eba1992b6a1b609caa7e52fa86cc4d3e76",
       "locators": []
     },
@@ -143,9 +143,9 @@
     },
     {
       "path": "index.html",
-      "size": 86318,
-      "mtimeMs": 1795775283073.4514,
-      "hash": "74b27992a35c2bd3ab2c2fe0dcc7d9c329f4afd9df3c8ee9e2636af52e84478c",
+      "size": 86137,
+      "mtimeMs": 1795782607424.3994,
+      "hash": "43eca68704afd99715a07fb1d6e6b24d8ab94f7f9262e6d7261c9772cbc94ff8",
       "locators": [
         {
           "kind": "class",
@@ -529,22 +529,22 @@
         },
         {
           "kind": "class",
-          "name": ".hero-secondary-button",
-          "line": 293
-        },
-        {
-          "kind": "class",
           "name": ".body-marquee-after",
-          "line": 299
+          "line": 298
         },
         {
           "kind": "id",
           "name": "#about",
-          "line": 338
+          "line": 337
         },
         {
           "kind": "class",
           "name": ".about-reference",
+          "line": 337
+        },
+        {
+          "kind": "class",
+          "name": ".about-reference-shape",
           "line": 338
         }
       ]
@@ -1844,9 +1844,9 @@
     },
     {
       "path": "pages/industries.html",
-      "size": 35772,
-      "mtimeMs": 1795779309115.5752,
-      "hash": "9093f6b4c519011c0bafcb2846688f265de1c6894af38283b7a3a9b9324c674b",
+      "size": 36074,
+      "mtimeMs": 1795781554657.66,
+      "hash": "1bb20719a318184714e6491a192977f8ac652abee1bd2b579e5085d773e02ac6",
       "locators": [
         {
           "kind": "class",
@@ -2200,61 +2200,61 @@
         },
         {
           "kind": "class",
-          "name": ".industry-primary-label",
-          "line": 128
-        },
-        {
-          "kind": "class",
           "name": ".industry-card-title",
-          "line": 129
+          "line": 128
         },
         {
           "kind": "heading",
           "name": "Pharmaceuticals &amp; Healthcare",
-          "line": 129
+          "line": 128
         },
         {
           "kind": "class",
           "name": ".industry-card-desc",
-          "line": 130
+          "line": 129
         },
         {
           "kind": "class",
           "name": ".industry-learn-more",
-          "line": 131
+          "line": 130
         },
         {
           "kind": "class",
           "name": ".industry-corner-accent",
-          "line": 133
+          "line": 132
         },
         {
           "kind": "heading",
           "name": "FMCG",
-          "line": 149
+          "line": 148
         },
         {
           "kind": "heading",
           "name": "Banking &amp; Financial Services",
-          "line": 169
+          "line": 168
         },
         {
           "kind": "heading",
           "name": "Insurance",
-          "line": 189
+          "line": 188
         },
         {
           "kind": "heading",
           "name": "Paints &amp; Coatings",
-          "line": 209
+          "line": 208
+        },
+        {
+          "kind": "heading",
+          "name": "Cement &amp; Building Materials",
+          "line": 228
         }
       ]
     },
     {
       "path": "pages/industry-detail.html",
-      "size": 11370,
-      "mtimeMs": 1795775811451.692,
-      "hash": "1b75b075d3c55089b996f9fa633ae2a538f899b3f78f6c0c58f2c7eae88e552f",
+      "size": 28053,
+      "mtimeMs": 1795781159630.1963,
+      "hash": "89b331114379978031fde122faf46feee482a8d2fdaa00085da94248e5278687",
       "locators": [
         {
           "kind": "class",
@@ -2303,178 +2303,233 @@
         },
         {
           "kind": "class",
-          "name": ".active",
-          "line": 20
-        },
-        {
-          "kind": "class",
           "name": ".nav-cta",
-          "line": 24
+          "line": 17
         },
         {
           "kind": "class",
           "name": ".industry-detail-hero",
-          "line": 30
+          "line": 23
+        },
+        {
+          "kind": "class",
+          "name": ".industry-page-hero",
+          "line": 23
         },
         {
           "kind": "class",
           "name": ".industry-detail-hero-inner",
-          "line": 31
+          "line": 24
+        },
+        {
+          "kind": "class",
+          "name": ".industry-page-hero-copy",
+          "line": 25
         },
         {
           "kind": "id",
           "name": "#detailBreadcrumb",
-          "line": 33
+          "line": 26
         },
         {
           "kind": "class",
           "name": ".contact-breadcrumb",
-          "line": 33
+          "line": 26
+        },
+        {
+          "kind": "id",
+          "name": "#detailEyebrow",
+          "line": 27
         },
         {
           "kind": "class",
           "name": ".industry-detail-kicker",
-          "line": 34
+          "line": 27
         },
         {
           "kind": "id",
           "name": "#detailTitle",
-          "line": 35
+          "line": 28
         },
         {
           "kind": "heading",
           "name": "Industry Solutions",
-          "line": 35
+          "line": 28
         },
         {
           "kind": "id",
-          "name": "#detailIntro",
-          "line": 36
+          "name": "#detailHeroIntro",
+          "line": 29
         },
         {
           "kind": "id",
-          "name": "#detailCta",
-          "line": 37
+          "name": "#detailHeroCta",
+          "line": 30
         },
         {
           "kind": "class",
-          "name": ".button",
-          "line": 37
+          "name": ".industry-detail-actions",
+          "line": 30
         },
         {
           "kind": "id",
           "name": "#detailHeroImage",
-          "line": 39
+          "line": 32
         },
         {
           "kind": "class",
           "name": ".industry-detail-hero-media",
-          "line": 39
+          "line": 32
         },
         {
           "kind": "class",
-          "name": ".industry-detail-content",
-          "line": 43
+          "name": ".industry-detail-introduction",
+          "line": 36
         },
         {
           "kind": "id",
-          "name": "#detailHeadingIndustry",
-          "line": 45
+          "name": "#detailPromise",
+          "line": 37
         },
         {
           "kind": "class",
-          "name": ".industry-detail-heading",
-          "line": 45
+          "name": ".industry-detail-introduction-inner",
+          "line": 37
         },
         {
           "kind": "heading",
-          "name": "Solutions shaped for",
-          "line": 45
+          "name": "Make every business interaction",
+          "line": 37
+        },
+        {
+          "kind": "id",
+          "name": "#detail-services",
+          "line": 40
         },
         {
           "kind": "class",
-          "name": ".industry-detail-grid",
+          "name": ".industry-detail-services-section",
+          "line": 40
+        },
+        {
+          "kind": "heading",
+          "name": "Solutions built around",
+          "line": 40
+        },
+        {
+          "kind": "id",
+          "name": "#detailApplications",
+          "line": 42
+        },
+        {
+          "kind": "class",
+          "name": ".industry-detail-applications",
+          "line": 42
+        },
+        {
+          "kind": "heading",
+          "name": "From brief to",
+          "line": 42
+        },
+        {
+          "kind": "id",
+          "name": "#detailPortfolio",
+          "line": 44
+        },
+        {
+          "kind": "class",
+          "name": ".industry-detail-portfolio",
+          "line": 44
+        },
+        {
+          "kind": "heading",
+          "name": "Ideas brought",
+          "line": 44
+        },
+        {
+          "kind": "id",
+          "name": "#detailWhyIntro",
+          "line": 46
+        },
+        {
+          "kind": "class",
+          "name": ".industry-detail-why",
+          "line": 46
+        },
+        {
+          "kind": "heading",
+          "name": "Built for your brand,",
           "line": 46
         },
         {
           "kind": "id",
-          "name": "#detailRequirements",
-          "line": 47
-        },
-        {
-          "kind": "class",
-          "name": ".industry-detail-panel",
-          "line": 47
-        },
-        {
-          "kind": "heading",
-          "name": "Typical requirements",
-          "line": 47
-        },
-        {
-          "kind": "id",
-          "name": "#detailSolution",
+          "name": "#detailCtaCopy",
           "line": 48
-        },
-        {
-          "kind": "class",
-          "name": ".industry-detail-panel-highlight",
-          "line": 48
-        },
-        {
-          "kind": "heading",
-          "name": "Our approach",
-          "line": 48
-        },
-        {
-          "kind": "heading",
-          "name": "Execution support",
-          "line": 49
-        },
-        {
-          "kind": "id",
-          "name": "#detailServices",
-          "line": 51
-        },
-        {
-          "kind": "class",
-          "name": ".industry-detail-services",
-          "line": 51
-        },
-        {
-          "kind": "heading",
-          "name": "Relevant solutions",
-          "line": 51
-        },
-        {
-          "kind": "class",
-          "name": ".cta-reference",
-          "line": 55
         },
         {
           "kind": "class",
           "name": ".industry-detail-cta",
-          "line": 55
+          "line": 48
         },
         {
           "kind": "heading",
-          "name": "Bring your next industry brief",
-          "line": 55
+          "name": "Let&rsquo;s create something",
+          "line": 48
+        },
+        {
+          "kind": "class",
+          "name": ".marquee-strip",
+          "line": 51
+        },
+        {
+          "kind": "class",
+          "name": ".footer-marquee",
+          "line": 51
         },
         {
           "kind": "class",
           "name": ".site-footer",
-          "line": 58
+          "line": 53
         },
         {
           "kind": "class",
           "name": ".reference-footer",
-          "line": 58
+          "line": 53
         },
         {
           "kind": "heading",
           "name": "Ideas. Experiences. Impact.",
-          "line": 58
+          "line": 53
+        },
+        {
+          "kind": "class",
+          "name": ".industry-service-card",
+          "line": 87
+        },
+        {
+          "kind": "heading",
+          "name": "${service[0]}",
+          "line": 87
+        },
+        {
+          "kind": "class",
+          "name": ".industry-application-card",
+          "line": 88
+        },
+        {
+          "kind": "heading",
+          "name": "${application[0]}",
+          "line": 88
+        },
+        {
+          "kind": "class",
+          "name": ".industry-portfolio-card",
+          "line": 89
+        },
+        {
+          "kind": "class",
+          "name": ".industry-why-item",
+          "line": 90
         }
       ]
     },
@@ -2911,9 +2966,9 @@
     },
     {
       "path": "styles.css",
-      "size": 414908,
-      "mtimeMs": 1795780308253.8293,
-      "hash": "9faf2227544783b6d749a038d6f22c9a3e9dae5068cc2767bfbdc877e12d2e5c",
+      "size": 428414,
+      "mtimeMs": 1795782430158.1282,
+      "hash": "75b15d7d7f2064506abeafabab038f22a129cc2cc76da0ad0cc9990cedee3c6d",
       "locators": [
         {
           "kind": "custom-property",
