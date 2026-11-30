@@ -18971,8 +18971,8 @@ button.portfolio-case-cta {
 .personalised-inputs-page .pi-collage-wrap {
   max-width: 530px;
   padding: 20px 22px 15px;
-  border: 1.5px solid rgba(255, 196, 0, .46);
-  border-radius: 34px;
+  border: 2px solid rgba(255, 196, 0, .72);
+  border-radius: 42px;
   background: #ffffff;
   box-shadow: 0 28px 58px rgba(15, 23, 42, .14), 0 0 0 8px rgba(255, 255, 255, .72);
   z-index: 1;
@@ -18992,6 +18992,7 @@ button.portfolio-case-cta {
 }
 
 .personalised-inputs-page .pi-collage-img {
+  border-radius: 30px;
   filter: drop-shadow(0 16px 15px rgba(15, 23, 42, .12));
   transition: transform .45s cubic-bezier(.2, .8, .2, 1), filter .35s ease;
 }
@@ -19220,8 +19221,12 @@ button.portfolio-case-cta {
 
   .personalised-inputs-page .pi-collage-wrap {
     padding: 12px 13px 9px;
-    border-radius: 22px;
+    border-radius: 28px;
     box-shadow: 0 16px 34px rgba(15, 23, 42, .12), 0 0 0 6px rgba(255, 255, 255, .66);
+  }
+
+  .personalised-inputs-page .pi-collage-img {
+    border-radius: 20px;
   }
 
   .personalised-inputs-page .pi-hero-content-col {
