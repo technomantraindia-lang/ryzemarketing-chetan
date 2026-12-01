@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-01T11:39:46.538Z",
-  "reason": "files renamed",
+  "builtAt": "2026-12-01T12:16:09.612Z",
+  "reason": "files deleted",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -53,22 +53,22 @@
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
       "size": 2091,
-      "mtimeMs": 1796125181417.9443,
-      "hash": "ee584e32d3c4acf14b09aa45a85017c40cbf7bb28bebab3614ffbea42c94c6d4",
+      "mtimeMs": 1796127367099.3738,
+      "hash": "06b793667f2503742fb8b1f398ccb5a6ce6d6ee50b0da5c47c8585180d1d8820",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
       "size": 3765,
-      "mtimeMs": 1796125181417.9443,
-      "hash": "5b4cf02e6941a638f3390aaa4359711c2577eac1dcd5ac6679c2558783763184",
+      "mtimeMs": 1796127367099.3738,
+      "hash": "1a90381a5304219d54b7607be5a20e7167771939974cc9b340aa38bf5d299431",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796125181111.1995,
-      "hash": "f02a6c93f0dc1a8ff25df0df2931def712494d0e0bb1d48ec2b5ec639e12d8d6",
+      "mtimeMs": 1796127366670.6921,
+      "hash": "75a0b251e86220efd2d8d7a0d6d513510eb92eda72443f2b12cab9f4182b2697",
       "locators": []
     },
     {
@@ -143,9 +143,9 @@
     },
     {
       "path": "index.html",
-      "size": 85983,
-      "mtimeMs": 1796099576693.4758,
-      "hash": "a90706242ba5225351ac41b29b6267c4cda5c0da2671ed8454938e548b0a3322",
+      "size": 86006,
+      "mtimeMs": 1796126004010.2068,
+      "hash": "2d819ecd8167081bf8ff93dc7365a9685cd1122fbd968e0cafa5a7f84b2ec937",
       "locators": [
         {
           "kind": "class",
@@ -2595,9 +2595,9 @@
     },
     {
       "path": "pages/portfolio.html",
-      "size": 19026,
-      "mtimeMs": 1796099514034.2883,
-      "hash": "07aceb8423247dde3cb82390c7e1acd1a9d7c67fa82acf3cd13af03fa1d0fd55",
+      "size": 19032,
+      "mtimeMs": 1796126005625.8086,
+      "hash": "6ef07d2c35ade24281014229cc216114792411d7f82e0c1094f2a77c05f46837",
       "locators": [
         {
           "kind": "class",

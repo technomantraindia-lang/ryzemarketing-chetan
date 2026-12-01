@@ -55,12 +55,12 @@
       solutionsTitle: 'Brand Experiences for Every [[Touchpoint]]',
       solutionsLead: 'Bring your brand to life through consistent products, campaigns and physical experiences that people remember.',
       cards: [
-        ['Brand Identity Kits', 'Thoughtful brand essentials that keep your visual identity consistent and visible.', 'icon-target', 'Branding%20%26%20Marketing/branding-brand-identity-kits.png'],
-        ['Campaign Collateral', 'Custom campaign materials that turn a strong idea into a clear brand story.', 'icon-megaphone', 'Branding%20%26%20Marketing/branding-campaign-collateral.png'],
-        ['Digital Brand Assets', 'Useful visual assets that help your message travel further and faster.', 'icon-bulb', 'Branding%20%26%20Marketing/branding-digital-brand-assets.png'],
-        ['Packaging & Print', 'Branded packaging and print details designed to make every handover count.', 'icon-layers', 'Branding%20%26%20Marketing/branding-packaging-print.png'],
-        ['Promotional Branding', 'High-utility merchandise that keeps your brand present in everyday life.', 'icon-gift', 'Branding%20%26%20Marketing/branding-promotional-branding.png'],
-        ['Custom Brand Experiences', 'End-to-end ideas that connect products, people and brand purpose.', 'icon-diamond', 'Branding%20%26%20Marketing/branding-custom-brand-experiences.png']
+        ['Brand Identity Kits', 'Thoughtful brand essentials that keep your visual identity consistent and visible.', 'icon-target', 'Branding%20%26%20Marketing/Brand%20Identity%20Kits.png'],
+        ['Campaign Collateral', 'Custom campaign materials that turn a strong idea into a clear brand story.', 'icon-megaphone', 'Branding%20%26%20Marketing/Campaign%20Collateral.png'],
+        ['Digital Brand Assets', 'Useful visual assets that help your message travel further and faster.', 'icon-bulb', 'Branding%20%26%20Marketing/Digital%20Brand%20Assets.png'],
+        ['Packaging & Print', 'Branded packaging and print details designed to make every handover count.', 'icon-layers', 'Branding%20%26%20Marketing/Packaging%20%26%20Print.png'],
+        ['Promotional Branding', 'High-utility merchandise that keeps your brand present in everyday life.', 'icon-gift', 'Branding%20%26%20Marketing/Promotional%20Branding.png'],
+        ['Custom Brand Experiences', 'End-to-end ideas that connect products, people and brand purpose.', 'icon-diamond', 'Branding%20%26%20Marketing/Custom%20Brand%20Experiences.png']
       ]
     }
   };
