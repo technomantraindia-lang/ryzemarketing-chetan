@@ -15,12 +15,12 @@
       solutionsTitle: 'Curated Gifting for Every [[Relationship]]',
       solutionsLead: 'From meaningful employee moments to premium client gestures, create gifting experiences people remember.',
       cards: [
-        ['Executive Gift Sets', 'Premium kits designed to make senior relationships feel valued.', 'icon-gift', 'Corporate%20Gifting/corporate-executive-gift-sets.png'],
-        ['Employee Welcome Kits', 'Thoughtful onboarding gifts that help people feel connected from day one.', 'icon-users', 'Corporate%20Gifting/corporate-employee-welcome-kits.png'],
-        ['Client Appreciation Gifts', 'Memorable gifting moments that keep your brand close to valued clients.', 'icon-handshake', 'Corporate%20Gifting/corporate-client-appreciation-gifts.png'],
-        ['Festive Gift Boxes', 'Seasonal collections curated for celebration, warmth and lasting recall.', 'icon-calendar', 'Corporate%20Gifting/corporate-festive-gift-boxes.png'],
-        ['Premium Drinkware', 'Useful branded essentials that stay visible throughout the workday.', 'icon-layers', 'Corporate%20Gifting/corporate-premium-drinkware.png'],
-        ['Custom Gift Hampers', 'Flexible product combinations created around your campaign and audience.', 'icon-diamond', 'Corporate%20Gifting/corporate-custom-gift-hampers.png']
+        ['Executive Gift Sets', 'Premium kits designed to make senior relationships feel valued.', 'icon-gift', 'Corporate%20Gifting/Executive%20Gift%20Sets.png'],
+        ['Employee Welcome Kits', 'Thoughtful onboarding gifts that help people feel connected from day one.', 'icon-users', 'Corporate%20Gifting/Employee%20Welcome%20Kits.png'],
+        ['Client Appreciation Gifts', 'Memorable gifting moments that keep your brand close to valued clients.', 'icon-handshake', 'Corporate%20Gifting/Client%20Appreciation%20Gifts.png'],
+        ['Festive Gift Boxes', 'Seasonal collections curated for celebration, warmth and lasting recall.', 'icon-calendar', 'Corporate%20Gifting/Festive%20Gift%20Boxes.png'],
+        ['Premium Drinkware', 'Useful branded essentials that stay visible throughout the workday.', 'icon-layers', 'Corporate%20Gifting/Premium%20Drinkware.png'],
+        ['Custom Gift Hampers', 'Flexible product combinations created around your campaign and audience.', 'icon-diamond', 'Corporate%20Gifting/Custom%20Gift%20Hampers.png']
       ]
     },
     events: {

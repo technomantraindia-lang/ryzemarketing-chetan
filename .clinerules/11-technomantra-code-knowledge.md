@@ -5,7 +5,7 @@
 - Indexed source files: 12
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-12-01T09:28:13.728Z
+- Updated: 2026-12-01T11:39:46.836Z
 
 ## Dependency edges
 - IMPORT pages/contact.html -> styles.css, script.js
@@ -31,9 +31,9 @@
 - UI pages/contact.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
 - UI index.html: #icon-chevron, #icon-layers, #icon-users, #icon-arrow, #icon-diamond, #icon-sliders, #icon-bulb, #icon-chat, #icon-box, #icon-calendar-check, #icon-chart, #icon-target, #icon-mountain, #icon-building
 - UI pages/about.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
-- UI pages/deatilspage/Branding & Marketing.html: .detail-page, .personalised-inputs-page, .category-loader-page
-- UI pages/deatilspage/Corporate Gifting.html: .detail-page, .personalised-inputs-page, .category-loader-page
-- UI pages/deatilspage/Events & Exhibitions.html: .detail-page, .personalised-inputs-page, .category-loader-page
+- UI pages/deatilspage/Branding & Marketing.html: .detail-page, .personalised-inputs-page, .category-loader-page, .category-loading-screen, .category-loader-mark, .category-loader-ring, .category-loader-dots
+- UI pages/deatilspage/Corporate Gifting.html: .detail-page, .personalised-inputs-page, .category-loader-page, .category-loading-screen, .category-loader-mark, .category-loader-ring, .category-loader-dots
+- UI pages/deatilspage/Events & Exhibitions.html: .detail-page, .personalised-inputs-page, .category-loader-page, .category-loading-screen, .category-loader-mark, .category-loader-ring, .category-loader-dots
 - UI pages/deatilspage/Personalised Inputs.html: #icon-chevron, #icon-arrow, #icon-medical, #icon-stethoscope, #icon-gift, #icon-handshake, #icon-diamond, #icon-calendar, #icon-layers, #icon-users, #icon-bulb, #icon-gear, #icon-truck, #icon-target
 - UI pages/industries.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-diamond, #icon-handshake, #icon-calendar, #icon-megaphone, #icon-layers
 - UI pages/industry-detail.html: #industry-detail-nav, #detailBreadcrumb, #detailEyebrow, #detailTitle, #detailHeroIntro, #detailHeroCta, #detailHeroImage, #detailHeroCaption, #detailPromise, #detailIntro, #detailIntroSupport, #detail-services, #detailHeadingIndustry, #detailOfferLead
