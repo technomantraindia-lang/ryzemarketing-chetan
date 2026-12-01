@@ -17,6 +17,18 @@ if (!document.body.classList.contains('category-detail-page')) {
   window.setTimeout(() => pageLoader.remove(), 700);
 }
 
+// Keep the WhatsApp contact action available across every page.
+if (document.body && !document.querySelector('.contact-whatsapp-float')) {
+  const whatsappFloat = document.createElement('a');
+  whatsappFloat.className = 'contact-whatsapp-float';
+  whatsappFloat.href = 'https://wa.me/919930735797?text=Hello%20Ryze%20Marketing%2C%20I%20would%20like%20to%20discuss%20a%20business%20requirement.';
+  whatsappFloat.target = '_blank';
+  whatsappFloat.rel = 'noopener noreferrer';
+  whatsappFloat.setAttribute('aria-label', 'Chat with Ryze Marketing on WhatsApp');
+  whatsappFloat.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.84 11.84 0 0 0 12.08 0C5.53 0 .2 5.32.2 11.88c0 2.09.55 4.13 1.59 5.92L.1 24l6.34-1.66a11.86 11.86 0 0 0 5.64 1.44h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.18-1.24-6.17-3.47-8.4ZM12.09 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.67-.23-.38a9.9 9.9 0 0 1-1.52-5.26C2.18 6.42 6.62 2 12.09 2c2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.47-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.5 1.7.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" /></svg>`;
+  document.body.appendChild(whatsappFloat);
+}
+
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
 if (toggle && nav) {
