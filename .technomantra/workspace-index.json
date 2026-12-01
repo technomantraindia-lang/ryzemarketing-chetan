@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-01T08:56:49.363Z",
-  "reason": "files created",
+  "builtAt": "2026-12-01T09:28:13.316Z",
+  "reason": "files renamed",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 25,
-    "rescanned": 5,
+    "reused": 27,
+    "rescanned": 3,
     "skipped": 0
   },
   "files": [
@@ -53,22 +53,22 @@
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
       "size": 2091,
-      "mtimeMs": 1796115116073.376,
-      "hash": "c5481a2ab5650be6da8c4c1d925b20a211d08b8805ffff9f288afa1ee85363d6",
+      "mtimeMs": 1796117286215.042,
+      "hash": "3ad606e7ec050d763b1b93af7258abd2980f63b77b57750244971585beac1f60",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
-      "size": 3473,
-      "mtimeMs": 1796115116073.376,
-      "hash": "34cc66e3055a0a8db3f59ee559f54635014f705bc9d2b758e6e445611eae3cc7",
+      "size": 3480,
+      "mtimeMs": 1796117286215.042,
+      "hash": "9768bb3cda42ae72ffb56f0e5ec6317a8a66c36f31e42a318dd016f8631a4ea5",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796115115696.37,
-      "hash": "41062de2c4d2b2523cbb8211044a6877c99ce4a19c9ca44edfeb1abaea2cf099",
+      "mtimeMs": 1796117285872.4673,
+      "hash": "6d45dd8d9731df32f5edee3be0f4f2764cfc22e8adc35a07118734ae51998555",
       "locators": []
     },
     {
@@ -136,9 +136,9 @@
     },
     {
       "path": "category-detail-loader.js",
-      "size": 12895,
-      "mtimeMs": 1796114781955.0132,
-      "hash": "afccc9958fb23be9d58caf01ababa636a5bd41e9746e2b34cfc0a783660570ce",
+      "size": 14735,
+      "mtimeMs": 1796116636797.6152,
+      "hash": "afaea4ca637a98aa2d52d2cf5cbef6fc296952dc6948cfb293a1cf59b6b0dad4",
       "locators": []
     },
     {
@@ -1436,9 +1436,9 @@
     },
     {
       "path": "pages/deatilspage/Personalised Inputs.html",
-      "size": 36923,
-      "mtimeMs": 1796115227838.6533,
-      "hash": "075b6e7fcc29ab4dbb8201ad6eed2ece6d622c2025f7601511d7856e34cea401",
+      "size": 40772,
+      "mtimeMs": 1796115996544.7512,
+      "hash": "e1c44eb7d72b78348a5915e069d15a97bcc380bcb4e4bf14b4964d4d404ab612",
       "locators": [
         {
           "kind": "class",
@@ -1767,7 +1767,7 @@
         },
         {
           "kind": "heading",
-          "name": "Why Personalisation",
+          "name": "Why Ryze",
           "line": 132
         },
         {
@@ -2943,9 +2943,9 @@
     },
     {
       "path": "script.js",
-      "size": 23856,
-      "mtimeMs": 1795771027937.5554,
-      "hash": "ed8dd82d55e8b492bdf1d96dab131461a2979655fd81955fd0c6983c1fd57614",
+      "size": 24707,
+      "mtimeMs": 1796115714429.8167,
+      "hash": "71e4154eb6940180a1e5d27d8db670f6624bc96140dadabee3e29bd6f29de8b9",
       "locators": [
         {
           "kind": "function",
@@ -2966,9 +2966,9 @@
     },
     {
       "path": "styles.css",
-      "size": 431802,
-      "mtimeMs": 1796115278237.0388,
-      "hash": "e138b18f72188327c7efdfa0666ff74b754eb69f58a3385f2885f950fd217816",
+      "size": 434012,
+      "mtimeMs": 1796115713748.0337,
+      "hash": "35d18cca40da7d2b9bbac094107c3a0211f59de90b3879ac71a0aa889346418e",
       "locators": [
         {
           "kind": "custom-property",

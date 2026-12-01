@@ -1,3 +1,22 @@
+// Fast branded page transition for pages that render directly instead of using the category loader.
+if (!document.body.classList.contains('category-detail-page')) {
+  const pageLoader = document.createElement('div');
+  const pageLoaderLogo = document.currentScript
+    ? new URL('assets/logo.png', document.currentScript.src).href
+    : 'assets/logo.png';
+  pageLoader.className = 'category-loading-screen site-page-loader';
+  pageLoader.setAttribute('aria-hidden', 'true');
+  pageLoader.innerHTML = `
+    <div class="category-loader-mark">
+      <span class="category-loader-ring"></span>
+      <img src="${pageLoaderLogo}" alt="" />
+    </div>
+    <p>Bringing your ideas to life<span class="category-loader-dots"><i></i><i></i><i></i></span></p>`;
+  document.body.prepend(pageLoader);
+  window.setTimeout(() => pageLoader.classList.add('is-hidden'), 420);
+  window.setTimeout(() => pageLoader.remove(), 700);
+}
+
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
 if (toggle && nav) {

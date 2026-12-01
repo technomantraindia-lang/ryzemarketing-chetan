@@ -1,4 +1,7 @@
 (function () {
+  const loadingStartedAt = performance.now();
+  const minimumLoadingTime = 360;
+
   const categories = {
     corporate: {
       name: 'Corporate Gifting',
@@ -238,7 +241,12 @@
       if (!response.ok) throw new Error(`Template request failed: ${response.status}`);
       return response.text();
     })
-    .then((markup) => {
+    .then(async (markup) => {
+      const remainingTime = minimumLoadingTime - (performance.now() - loadingStartedAt);
+      if (remainingTime > 0) {
+        await new Promise((resolve) => setTimeout(resolve, remainingTime));
+      }
+
       const template = new DOMParser().parseFromString(markup, 'text/html');
       template.body.querySelectorAll('script').forEach((script) => script.remove());
       document.body.replaceChildren(...Array.from(template.body.childNodes).map((node) => document.importNode(node, true)));

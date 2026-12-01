@@ -4,9 +4,9 @@
 
 - Workspace: ryze marketing
 - Indexed: 30 source files
-- Reused unchanged: 25
-- Rescanned: 5
-- Built: 2026-12-01T08:56:49.363Z
+- Reused unchanged: 27
+- Rescanned: 3
+- Built: 2026-12-01T09:28:13.316Z
 
 ## Retrieval policy
 - The native resolver reads the local index and injects at most five task-ranked candidate paths/locators.

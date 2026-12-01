@@ -13,6 +13,134 @@
   --sans: 'DM Sans', Arial, sans-serif;
 }
 
+/* Branded loading state shown while category detail pages are being prepared. */
+.category-loading-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 18px;
+  padding: 24px;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 196, 0, .16), transparent 24%),
+    linear-gradient(135deg, #fffdf7 0%, #f3f8fb 100%);
+}
+
+.site-page-loader {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  transition: opacity .22s ease, visibility .22s ease;
+}
+
+.site-page-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.category-loader-mark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 118px;
+  height: 118px;
+  animation: category-loader-pulse .9s ease-in-out infinite;
+}
+
+.category-loader-mark::before,
+.category-loader-mark::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(255, 196, 0, .38);
+  border-radius: 50%;
+  animation: category-loader-orbit 1.25s ease-in-out infinite;
+}
+
+.category-loader-mark::after {
+  inset: -4px;
+  border-color: rgba(18, 24, 32, .12);
+  animation-delay: -.42s;
+}
+
+.category-loader-mark img {
+  position: relative;
+  z-index: 1;
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(18, 24, 32, .12);
+}
+
+.category-loader-ring {
+  position: absolute;
+  inset: -1px;
+  border: 4px solid rgba(255, 196, 0, .2);
+  border-top-color: var(--yellow);
+  border-right-color: var(--ink);
+  border-radius: 50%;
+  animation: category-loader-spin .65s linear infinite;
+}
+
+.category-loading-screen p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.category-loader-dots {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.category-loader-dots i {
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--yellow-dark);
+  animation: category-loader-dot .58s ease-in-out infinite;
+}
+
+.category-loader-dots i:nth-child(2) { animation-delay: .15s; }
+.category-loader-dots i:nth-child(3) { animation-delay: .3s; }
+
+@keyframes category-loader-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes category-loader-dot {
+  0%, 100% { opacity: .35; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}
+
+@keyframes category-loader-pulse {
+  0%, 100% { transform: scale(.98); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes category-loader-orbit {
+  0%, 100% { opacity: .35; transform: scale(.94); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-loader-ring,
+  .category-loader-dots i,
+  .category-loader-mark,
+  .category-loader-mark::before,
+  .category-loader-mark::after {
+    animation: none;
+  }
+}
+
 /* Pharma Marketing Solutions section */
 .pharma-marketing-section {
   position: relative;
