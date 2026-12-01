@@ -33,7 +33,7 @@
       solutionsLead: 'Create consistent, memorable touchpoints that help your event stand out before, during and after the show.',
       cards: [
         ['Event Starter Kits', 'Branded essentials that set the tone for a smooth and memorable event.', 'icon-calendar', 'Events%20%26%20Exhibitions/events-event-starter-kits.png'],
-        ['Exhibition Displays', 'High-impact visual details that help your space attract the right audience.', 'icon-layers', 'Events%20%26%20Exhibitions/events-exhibition-displays.png'],
+        ['Exhibition Displays', 'High-impact visual details that help your space attract the right audience.', 'icon-layers', 'Events%20%26%20Exhibitions/events-exhibition-displays.png', 'Events%20%26%20Exhibitions/events-exhibition-displays1.png'],
         ['Conference Gifting', 'Useful, considered gifts that keep your brand part of the conversation.', 'icon-gift', 'Events%20%26%20Exhibitions/events-conference-gifting.png'],
         ['Launch Experiences', 'Coordinated launch moments designed to create attention and excitement.', 'icon-bulb', 'Events%20%26%20Exhibitions/events-launch-experiences.png'],
         ['Booth Essentials', 'Practical branded accessories that make your team and space work better.', 'icon-gear', 'Events%20%26%20Exhibitions/events-booth-essentials.png'],
@@ -136,8 +136,9 @@
 
     document.querySelectorAll('.pi-solution-card').forEach((card, index) => {
       const item = config.cards[index];
+      card.hidden = !item;
       if (!item) return;
-      const [title, descriptionText, icon, image] = item;
+      const [title, descriptionText, icon, image, hoverImage] = item;
       const cardTitle = card.querySelector('.pi-card-title');
       if (cardTitle) cardTitle.textContent = title;
       const cardDescription = card.querySelector('.pi-card-desc');
@@ -146,8 +147,31 @@
       if (iconUse) iconUse.setAttribute('href', `#${icon}`);
       const cardImage = card.querySelector('.pi-card-photo');
       if (cardImage) {
-        cardImage.src = `../../assets/${image}`;
+        const imageSrc = `../../assets/${image}`;
+        const hoverImageSrc = hoverImage ? `../../assets/${hoverImage}` : '';
+        cardImage.src = imageSrc;
         cardImage.alt = `${title} — ${config.name}`;
+
+        if (hoverImageSrc && !cardImage.dataset.hoverBound) {
+          cardImage.dataset.hoverBound = 'true';
+          cardImage.dataset.defaultSrc = imageSrc;
+          cardImage.dataset.hoverSrc = hoverImageSrc;
+
+          const preload = new Image();
+          preload.src = hoverImageSrc;
+
+          const showHoverImage = () => {
+            cardImage.src = hoverImageSrc;
+          };
+          const showDefaultImage = () => {
+            cardImage.src = imageSrc;
+          };
+
+          cardImage.addEventListener('pointerenter', showHoverImage);
+          cardImage.addEventListener('pointerleave', showDefaultImage);
+          cardImage.addEventListener('focus', showHoverImage);
+          cardImage.addEventListener('blur', showDefaultImage);
+        }
       }
     });
 
@@ -158,6 +182,19 @@
 
     document.querySelectorAll('.cta-reference-action a').forEach((link) => {
       link.href = `../contact.html?category=${enquiryCategory}#contact-form-section`;
+    });
+
+    document.querySelectorAll('.pi-reel-card').forEach((reelCard) => {
+      const reelVideo = reelCard.querySelector('.pi-reel-video');
+      const reelEmpty = reelCard.querySelector('.pi-reel-empty');
+      if (!reelVideo || !reelEmpty) return;
+
+      const showReelFallback = () => {
+        reelVideo.hidden = true;
+        reelEmpty.hidden = false;
+      };
+      reelVideo.addEventListener('error', showReelFallback, { once: true });
+      if (reelVideo.readyState === 0) reelVideo.load();
     });
 
     updateVerticalLinks();

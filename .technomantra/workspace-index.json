@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-01T03:31:35.620Z",
-  "reason": "startup",
+  "builtAt": "2026-12-01T08:56:49.363Z",
+  "reason": "files created",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 24,
-    "rescanned": 6,
+    "reused": 25,
+    "rescanned": 5,
     "skipped": 0
   },
   "files": [
@@ -52,30 +52,30 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 2097,
-      "mtimeMs": 1796095880697.7998,
-      "hash": "831f3782eadacbfe105e8f32db59ab38601cb8bb131c78fbafffc11f93c4a703",
+      "size": 2091,
+      "mtimeMs": 1796115116073.376,
+      "hash": "c5481a2ab5650be6da8c4c1d925b20a211d08b8805ffff9f288afa1ee85363d6",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
-      "size": 3421,
-      "mtimeMs": 1796095880697.7998,
-      "hash": "150fa46406ea83bd54e36f393099609480ba9d8ee37bdd8d280f710d5cfc2ae3",
+      "size": 3473,
+      "mtimeMs": 1796115116073.376,
+      "hash": "34cc66e3055a0a8db3f59ee559f54635014f705bc9d2b758e6e445611eae3cc7",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796017490530.2234,
-      "hash": "340e4871e2dc4830628b7dd92f8df1f46feea5f0e372e3457fb43911d90f69ba",
+      "mtimeMs": 1796115115696.37,
+      "hash": "41062de2c4d2b2523cbb8211044a6877c99ce4a19c9ca44edfeb1abaea2cf099",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
-      "size": 2466,
-      "mtimeMs": 1796095894438.4768,
-      "hash": "36432d09ffcabe4d39b832d2eb9093c3ff3dc0a17d772ae5dae194159ab597ea",
+      "size": 2538,
+      "mtimeMs": 1796111424980.2014,
+      "hash": "53e442c0a63ca7e241d76d72fcc537936d6ab71fb541c53d47c2a2fc598df43e",
       "locators": []
     },
     {
@@ -136,16 +136,16 @@
     },
     {
       "path": "category-detail-loader.js",
-      "size": 11448,
-      "mtimeMs": 1795520781014.9922,
-      "hash": "e13fe6194be4652fc7de5a8405f9a9bc0d73a10a0eb1dd82234d493d1cc544e9",
+      "size": 12895,
+      "mtimeMs": 1796114781955.0132,
+      "hash": "afccc9958fb23be9d58caf01ababa636a5bd41e9746e2b34cfc0a783660570ce",
       "locators": []
     },
     {
       "path": "index.html",
-      "size": 86137,
-      "mtimeMs": 1795782607424.3994,
-      "hash": "43eca68704afd99715a07fb1d6e6b24d8ab94f7f9262e6d7261c9772cbc94ff8",
+      "size": 85983,
+      "mtimeMs": 1796099576693.4758,
+      "hash": "a90706242ba5225351ac41b29b6267c4cda5c0da2671ed8454938e548b0a3322",
       "locators": [
         {
           "kind": "class",
@@ -551,9 +551,9 @@
     },
     {
       "path": "pages/about.html",
-      "size": 38746,
-      "mtimeMs": 1795767258908.1018,
-      "hash": "b22a91b0e56570b29988a4deec0c9024cb8eb9b05c19b1d009c9e325eef6fb50",
+      "size": 38680,
+      "mtimeMs": 1796099518591.113,
+      "hash": "6ec9f9136ccfed8b8ddff0fed7f76d310955011911151200f988dd756c65582b",
       "locators": [
         {
           "kind": "class",
@@ -959,9 +959,9 @@
     },
     {
       "path": "pages/contact.html",
-      "size": 47706,
-      "mtimeMs": 1795767260229.0554,
-      "hash": "67c01dfc67a3449e9f36ccd7a79345412b11455fec896ab26a87142e2871e617",
+      "size": 47662,
+      "mtimeMs": 1796099519897.05,
+      "hash": "50f150b2d2c7483176d334ae43aa4425c96e44e54b5958096fb5992a3fcafaed",
       "locators": [
         {
           "kind": "class",
@@ -1436,9 +1436,9 @@
     },
     {
       "path": "pages/deatilspage/Personalised Inputs.html",
-      "size": 33499,
-      "mtimeMs": 1795767261474.5127,
-      "hash": "61b0f16e2d2d7511da09b4a759fe005933ab902ad9900936b614cb920bffcf66",
+      "size": 36923,
+      "mtimeMs": 1796115227838.6533,
+      "hash": "075b6e7fcc29ab4dbb8201ad6eed2ece6d622c2025f7601511d7856e34cea401",
       "locators": [
         {
           "kind": "class",
@@ -1652,7 +1652,7 @@
         },
         {
           "kind": "heading",
-          "name": "Personalised",
+          "name": "Gimmicks",
           "line": 76
         },
         {
@@ -1844,9 +1844,9 @@
     },
     {
       "path": "pages/industries.html",
-      "size": 34889,
-      "mtimeMs": 1796018145451.6755,
-      "hash": "84bada5764b5f6489e63b0713d791f1909ab2afa0c1359591950e706852bd08d",
+      "size": 34856,
+      "mtimeMs": 1796099516051.938,
+      "hash": "55db662bcaee82706cc373d73b3fb00c0cc65227bf90e5af6a3306ae9e4a0c54",
       "locators": [
         {
           "kind": "class",
@@ -2535,9 +2535,9 @@
     },
     {
       "path": "pages/portfolio.html",
-      "size": 19085,
-      "mtimeMs": 1795776011589.8816,
-      "hash": "8a4c325ae78b40f77e9169210fa8be6305afa6f830e6f76c5ccf019ccf636643",
+      "size": 19026,
+      "mtimeMs": 1796099514034.2883,
+      "hash": "07aceb8423247dde3cb82390c7e1acd1a9d7c67fa82acf3cd13af03fa1d0fd55",
       "locators": [
         {
           "kind": "class",
@@ -2966,9 +2966,9 @@
     },
     {
       "path": "styles.css",
-      "size": 428511,
-      "mtimeMs": 1796025538232.4736,
-      "hash": "134efd1e4fa732ad753808769e7e51f7c7d72c9dfc4b47faa33d4235b2700b3e",
+      "size": 431802,
+      "mtimeMs": 1796115278237.0388,
+      "hash": "e138b18f72188327c7efdfa0666ff74b754eb69f58a3385f2885f950fd217816",
       "locators": [
         {
           "kind": "custom-property",

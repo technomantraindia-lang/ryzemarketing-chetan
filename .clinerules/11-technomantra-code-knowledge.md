@@ -5,11 +5,11 @@
 - Indexed source files: 12
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-12-01T03:31:20.695Z
+- Updated: 2026-12-01T08:56:49.668Z
 
 ## Dependency edges
-- IMPORT index.html -> styles.css, script.js
 - IMPORT pages/contact.html -> styles.css, script.js
+- IMPORT index.html -> styles.css, script.js
 - IMPORT pages/about.html -> styles.css, script.js
 - IMPORT pages/deatilspage/Branding & Marketing.html -> styles.css, category-detail-loader.js
 - IMPORT pages/deatilspage/Corporate Gifting.html -> styles.css, category-detail-loader.js
@@ -24,12 +24,12 @@
 - DB script.js -> different
 
 ## Symbols
-- SYMBOL category-detail-loader.js: highlight, setText, updateVerticalLinks, applyCategory
+- SYMBOL category-detail-loader.js: highlight, setText, updateVerticalLinks, applyCategory, showHoverImage, showDefaultImage, showReelFallback
 - SYMBOL script.js: populateServiceOptions, openEnquiryModal, closeEnquiryModal, closeVerticalsDropdown, closePortfolioDetail, openPortfolioDetail, openPortfolio, showHeroSlide, getScrollStep, updateActiveDot
 
 ## UI/style selectors
-- UI index.html: #icon-chevron, #icon-layers, #icon-users, #icon-arrow, #icon-diamond, #icon-sliders, #icon-bulb, #icon-chat, #icon-box, #icon-calendar-check, #icon-chart, #icon-target, #icon-mountain, #icon-building
 - UI pages/contact.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
+- UI index.html: #icon-chevron, #icon-layers, #icon-users, #icon-arrow, #icon-diamond, #icon-sliders, #icon-bulb, #icon-chat, #icon-box, #icon-calendar-check, #icon-chart, #icon-target, #icon-mountain, #icon-building
 - UI pages/about.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
 - UI pages/deatilspage/Branding & Marketing.html: .detail-page, .personalised-inputs-page, .category-loader-page
 - UI pages/deatilspage/Corporate Gifting.html: .detail-page, .personalised-inputs-page, .category-loader-page

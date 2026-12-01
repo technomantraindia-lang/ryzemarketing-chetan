@@ -644,3 +644,26 @@ if (enquiryForm && popupFeedback) {
     });
   });
 }
+
+// Reel cards enter from different directions when their section reaches the viewport.
+const reelSections = document.querySelectorAll('.pi-reel-section');
+if (reelSections.length) {
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reducedMotion || !('IntersectionObserver' in window)) {
+    reelSections.forEach((section) => section.classList.add('is-visible'));
+  } else {
+    const reelObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.18 });
+
+    reelSections.forEach((section) => {
+      section.classList.add('pi-reel-entrance-ready');
+      reelObserver.observe(section);
+    });
+  }
+}
