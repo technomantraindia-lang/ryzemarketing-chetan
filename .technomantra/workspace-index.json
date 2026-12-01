@@ -1,7 +1,7 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-11-30T05:44:50.510Z",
+  "builtAt": "2026-12-01T03:31:35.620Z",
   "reason": "startup",
   "policy": {
     "localOnly": true,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 22,
-    "rescanned": 8,
+    "reused": 24,
+    "rescanned": 6,
     "skipped": 0
   },
   "files": [
@@ -52,30 +52,30 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 2107,
-      "mtimeMs": 1796017479303.1565,
-      "hash": "2d3ecd6c3d843bf6d4f7a5fd677fee53cff276f1617706a43f37fe35b8971cb4",
+      "size": 2097,
+      "mtimeMs": 1796095880697.7998,
+      "hash": "831f3782eadacbfe105e8f32db59ab38601cb8bb131c78fbafffc11f93c4a703",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
       "size": 3421,
-      "mtimeMs": 1796017479289.618,
-      "hash": "3ec711f320de982bda539965ae8cd968b3584a0c70688983a15f906a442f98a0",
+      "mtimeMs": 1796095880697.7998,
+      "hash": "150fa46406ea83bd54e36f393099609480ba9d8ee37bdd8d280f710d5cfc2ae3",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
-      "size": 709,
-      "mtimeMs": 1795780587064.1267,
-      "hash": "c1fa75c3d1536234c09ad6e9fae1fdf5ed59c31933616559b0d4fe7a0f406fb7",
+      "size": 708,
+      "mtimeMs": 1796017490530.2234,
+      "hash": "340e4871e2dc4830628b7dd92f8df1f46feea5f0e372e3457fb43911d90f69ba",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
-      "size": 2476,
-      "mtimeMs": 1796017490224.3535,
-      "hash": "cb12b9ceb486e6351414231fbed492eba1992b6a1b609caa7e52fa86cc4d3e76",
+      "size": 2466,
+      "mtimeMs": 1796095894438.4768,
+      "hash": "36432d09ffcabe4d39b832d2eb9093c3ff3dc0a17d772ae5dae194159ab597ea",
       "locators": []
     },
     {
@@ -1844,9 +1844,9 @@
     },
     {
       "path": "pages/industries.html",
-      "size": 36074,
-      "mtimeMs": 1795781554657.66,
-      "hash": "1bb20719a318184714e6491a192977f8ac652abee1bd2b579e5085d773e02ac6",
+      "size": 34889,
+      "mtimeMs": 1796018145451.6755,
+      "hash": "84bada5764b5f6489e63b0713d791f1909ab2afa0c1359591950e706852bd08d",
       "locators": [
         {
           "kind": "class",
@@ -2215,38 +2215,38 @@
         },
         {
           "kind": "class",
-          "name": ".industry-learn-more",
-          "line": 130
-        },
-        {
-          "kind": "class",
           "name": ".industry-corner-accent",
-          "line": 132
+          "line": 131
         },
         {
           "kind": "heading",
           "name": "FMCG",
-          "line": 148
+          "line": 147
         },
         {
           "kind": "heading",
           "name": "Banking &amp; Financial Services",
-          "line": 168
+          "line": 166
         },
         {
           "kind": "heading",
           "name": "Insurance",
-          "line": 188
+          "line": 185
         },
         {
           "kind": "heading",
           "name": "Paints &amp; Coatings",
-          "line": 208
+          "line": 204
         },
         {
           "kind": "heading",
           "name": "Cement &amp; Building Materials",
-          "line": 228
+          "line": 223
+        },
+        {
+          "kind": "heading",
+          "name": "Tiles &amp; Building Materials",
+          "line": 242
         }
       ]
     },
@@ -2966,9 +2966,9 @@
     },
     {
       "path": "styles.css",
-      "size": 428414,
-      "mtimeMs": 1795782430158.1282,
-      "hash": "75b15d7d7f2064506abeafabab038f22a129cc2cc76da0ad0cc9990cedee3c6d",
+      "size": 428511,
+      "mtimeMs": 1796025538232.4736,
+      "hash": "134efd1e4fa732ad753808769e7e51f7c7d72c9dfc4b47faa33d4235b2700b3e",
       "locators": [
         {
           "kind": "custom-property",

@@ -4,9 +4,9 @@
 
 - Workspace: ryze marketing
 - Technology: HTML/CSS/JavaScript
-- Active file at refresh: pages/portfolio.html
+- Active file at refresh: index.html
 - Local code graph: 12 files · 12 edges · 0 matched flows
-- Refreshed: 2026-11-30T05:44:39.292Z
+- Refreshed: 2026-12-01T03:31:20.697Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static
@@ -15,7 +15,6 @@
 - index.html
 
 ### Pages / views
-- pages/portfolio.html
 - pages/contact.html
 - pages/about.html
 - pages/deatilspage/Branding & Marketing.html
@@ -24,6 +23,7 @@
 - pages/deatilspage/Personalised Inputs.html
 - pages/industries.html
 - pages/industry-detail.html
+- pages/portfolio.html
 
 ### Styles
 - styles.css
@@ -32,9 +32,8 @@
 - pages/contact.html
 
 ## High-value project files
-- pages/portfolio.html
-- pages/contact.html
 - index.html
+- pages/contact.html
 - pages/about.html
 - pages/deatilspage/Branding & Marketing.html
 - pages/deatilspage/Corporate Gifting.html
@@ -42,6 +41,7 @@
 - pages/deatilspage/Personalised Inputs.html
 - pages/industries.html
 - pages/industry-detail.html
+- pages/portfolio.html
 - styles.css
 - .clinerules/05-technomantra-execution-mode.md
 - .clinerules/06-technomantra-developer-mode.md

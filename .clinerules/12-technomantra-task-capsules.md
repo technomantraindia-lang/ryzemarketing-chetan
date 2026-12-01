@@ -22,7 +22,7 @@ The extension refreshes this file automatically. Prefer its concise state over o
 - Framework: html-static
 - Developer mode: smart
 - Model mode: eco
-- Active file: index.html
+- Active file: pages/contact.html
 - Objective: Continue work in this project session.
 - Blocker: none
 - Next action: Continue from current project evidence and the newest developer instruction.
@@ -33,10 +33,13 @@ The extension refreshes this file automatically. Prefer its concise state over o
 - pages/contact.html
 
 ## Recent files in this workspace/window
-- index.html
-- pages/portfolio.html
-- pages/deatilspage/Personalised Inputs.html
 - pages/contact.html
+- pages/about.html
+- pages/industries.html
+- pages/industry-detail.html
+- pages/portfolio.html
+- index.html
+- pages/deatilspage/Personalised Inputs.html
 - site-source/index.html
 - site-source/dist/index.html
 - dist/index.html
