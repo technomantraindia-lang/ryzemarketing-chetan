@@ -12478,7 +12478,16 @@ pointer-events: auto;
 
 @media (max-width: 700px) {
   .personalised-inputs-page .gimmicks-why-section {
-    padding: 64px 0;
+    padding: 46px 0 58px;
+  }
+
+  .personalised-inputs-page .gimmicks-why-section::before,
+  .personalised-inputs-page .gimmicks-why-section::after {
+    display: none;
+  }
+
+  .personalised-inputs-page .gimmicks-why-section > .container {
+    width: min(100% - 40px, 560px);
   }
 
   .personalised-inputs-page .gimmicks-why-inner {
@@ -12499,11 +12508,43 @@ pointer-events: auto;
 
   .personalised-inputs-page .gimmicks-why-heading h2 {
     margin-top: 18px;
-    font-size: clamp(42px, 13vw, 64px);
+    margin-bottom: 18px;
+    font-size: clamp(36px, 11vw, 50px);
+    line-height: .96;
+  }
+
+  .personalised-inputs-page .gimmicks-why-heading h2 em::after {
+    width: 68%;
+    height: 4px;
+    margin-top: 8px;
   }
 
   .personalised-inputs-page .gimmicks-why-heading > p {
     font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .personalised-inputs-page .gimmicks-campaign-prompt {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    min-height: 0;
+    padding: 26px 22px 28px;
+    border-radius: 26px;
+  }
+
+  .personalised-inputs-page .gimmicks-campaign-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .personalised-inputs-page .gimmicks-campaign-kicker {
+    margin-bottom: 10px;
+    font-size: 22px;
+  }
+
+  .personalised-inputs-page .gimmicks-campaign-prompt h3 {
+    font-size: 17px;
+    line-height: 1.4;
   }
 
   .personalised-inputs-page .gimmicks-campaign-prompt {
