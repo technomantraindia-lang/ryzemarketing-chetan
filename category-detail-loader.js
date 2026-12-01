@@ -132,6 +132,7 @@
 
     const solutionTitle = document.querySelector('.pi-solutions-title');
     if (solutionTitle) solutionTitle.innerHTML = highlight(config.solutionsTitle);
+    setText('.pi-solutions-kicker-text', 'WHAT WE CREATE');
     setText('.pi-solutions-lead', config.solutionsLead);
 
     document.querySelectorAll('.pi-solution-card').forEach((card, index) => {
@@ -173,6 +174,38 @@
           cardImage.addEventListener('blur', showDefaultImage);
         }
       }
+    });
+
+    // The reel and Gimmicks-specific copy belong only to the standalone Gimmicks page.
+    // Restore the shared process section for the other category detail pages.
+    const reelSection = document.querySelector('.pi-reel-section');
+    if (reelSection) reelSection.remove();
+
+    const processKicker = document.querySelector('.detail-process-heading .detail-kicker');
+    if (processKicker) processKicker.innerHTML = '<span></span>OUR APPROACH';
+
+    const processTitle = document.querySelector('.detail-process-heading h2');
+    if (processTitle) processTitle.innerHTML = 'From Brief to <em>Brand Impact</em>';
+
+    const processLead = document.querySelector('.detail-process-heading p');
+    if (processLead) processLead.textContent = 'A clear, collaborative process that keeps your audience and objectives at the centre.';
+
+    const processSteps = [
+      ['icon-calendar', 'Understand', 'We learn about your goals, audience and communication needs.'],
+      ['icon-bulb', 'Conceptualise', 'We develop ideas, formats and product options that fit your brand.'],
+      ['icon-gear', 'Create', 'We design, source and customise every detail for the best fit.'],
+      ['icon-truck', 'Deliver', 'We coordinate execution and ensure a smooth, reliable delivery.']
+    ];
+
+    document.querySelectorAll('.detail-process-step').forEach((step, index) => {
+      const item = processSteps[index];
+      if (!item) return;
+      const icon = step.querySelector('.detail-process-icon use');
+      if (icon) icon.setAttribute('href', `#${item[0]}`);
+      const title = step.querySelector('h3');
+      if (title) title.textContent = item[1];
+      const description = step.querySelector('p');
+      if (description) description.textContent = item[2];
     });
 
     const ctaTitle = document.querySelector('.cta-reference-copy h2');
