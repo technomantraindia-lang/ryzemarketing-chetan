@@ -75,7 +75,7 @@
 
   const updateVerticalLinks = () => {
     const links = {
-      'Personalised Inputs': './Personalised%20Inputs.html',
+      Gimmicks: './Personalised%20Inputs.html',
       'Corporate Gifting': './Corporate%20Gifting.html',
       'Events & Exhibitions': './Events%20%26%20Exhibitions.html',
       'Branding & Marketing': './Branding%20%26%20Marketing.html'
