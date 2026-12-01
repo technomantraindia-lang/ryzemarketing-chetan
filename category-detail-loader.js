@@ -183,6 +183,7 @@
     // Restore the shared process section for the other category detail pages.
     const reelSection = document.querySelector('.pi-reel-section');
     if (reelSection) reelSection.remove();
+    document.querySelectorAll('.gimmicks-only-section').forEach((section) => section.remove());
 
     const processKicker = document.querySelector('.detail-process-heading .detail-kicker');
     if (processKicker) processKicker.innerHTML = '<span></span>OUR APPROACH';
