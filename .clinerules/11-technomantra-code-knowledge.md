@@ -5,7 +5,7 @@
 - Indexed source files: 12
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-12-01T12:16:09.930Z
+- Updated: 2026-12-02T04:31:49.392Z
 
 ## Dependency edges
 - IMPORT pages/contact.html -> styles.css, script.js
@@ -20,7 +20,7 @@
 - IMPORT pages/portfolio.html -> styles.css, script.js
 
 ## Database references
-- DB category-detail-loader.js -> meaningful, day, lasting, useful, a, Brief
+- DB category-detail-loader.js -> day, creative, useful, a, our, Brief
 - DB script.js -> different
 
 ## Symbols

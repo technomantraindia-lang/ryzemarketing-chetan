@@ -7,40 +7,87 @@
       name: 'Corporate Gifting',
       bannerBefore: 'Corporate',
       bannerAfter: 'Gifting',
-      description: 'Thoughtfully curated gifting solutions designed to strengthen relationships and make every brand moment memorable.',
+      description: 'We offer customised corporate gifting solutions that help businesses appreciate people, strengthen relationships and create lasting brand impressions.',
       heroImage: '../../assets/Corporate%20Gifting/corporate-gifting.png',
-      heroTitle: 'Thoughtful gifting that makes every [[brand relationship]] count.',
-      heroLead: 'Create memorable connections with curated gifts designed around your employees, clients, partners and brand.',
+      heroTitle: 'Curated gifting for every [[relationship]].',
+      heroLead: 'We offer customised corporate gifting solutions that help businesses appreciate people, strengthen relationships and create lasting brand impressions.',
       featureTitle: 'Why Corporate Gifting Matters?',
+      solutionsKicker: 'OUR OFFERINGS',
       solutionsTitle: 'Curated Gifting for Every [[Relationship]]',
-      solutionsLead: 'From meaningful employee moments to premium client gestures, create gifting experiences people remember.',
+      solutionsLead: 'We offer customised corporate gifting solutions that help businesses appreciate people, strengthen relationships and create lasting brand impressions.',
       cards: [
-        ['Executive Gift Sets', 'Premium kits designed to make senior relationships feel valued.', 'icon-gift', 'Corporate%20Gifting/Executive%20Gift%20Sets.png'],
-        ['Employee Welcome Kits', 'Thoughtful onboarding gifts that help people feel connected from day one.', 'icon-users', 'Corporate%20Gifting/Employee%20Welcome%20Kits.png'],
-        ['Client Appreciation Gifts', 'Memorable gifting moments that keep your brand close to valued clients.', 'icon-handshake', 'Corporate%20Gifting/Client%20Appreciation%20Gifts.png'],
-        ['Festive Gift Boxes', 'Seasonal collections curated for celebration, warmth and lasting recall.', 'icon-calendar', 'Corporate%20Gifting/Festive%20Gift%20Boxes.png'],
-        ['Premium Drinkware', 'Useful branded essentials that stay visible throughout the workday.', 'icon-layers', 'Corporate%20Gifting/Premium%20Drinkware.png'],
-        ['Custom Gift Hampers', 'Flexible product combinations created around your campaign and audience.', 'icon-diamond', 'Corporate%20Gifting/Custom%20Gift%20Hampers.png']
+        ['Branded Gifts', 'Customised merchandise and utility products featuring your brand identity.', 'icon-gift', 'Corporate%20Gifting/Premium%20Drinkware.png'],
+        ['Festival Hampers', 'Thoughtfully curated hampers for festive celebrations and corporate occasions.', 'icon-calendar', 'Corporate%20Gifting/Festive%20Gift%20Boxes.png'],
+        ['Employee Welcome Kits', 'Personalised onboarding kits that make employees feel valued from day one.', 'icon-users', 'Corporate%20Gifting/Employee%20Welcome%20Kits.png'],
+        ['Medical Educational Inputs', 'Customised educational and promotional materials designed for healthcare professionals.', 'icon-stethoscope', 'Personalised%20Inputs/Medical%20%26%20Educational%20Inputs.png'],
+        ['Customised Concept Inputs', 'Creative, tailor-made gifting concepts developed around your brand, campaign or occasion.', 'icon-diamond', 'Corporate%20Gifting/Custom%20Gift%20Hampers.png']
       ]
     },
     events: {
       name: 'Events & Exhibitions',
       bannerBefore: 'Events &',
       bannerAfter: 'Exhibitions',
-      description: 'Bringing your events and exhibitions to life with thoughtful experiences, branded details and seamless execution.',
+      description: 'We conceptualise and execute impactful events and exhibition experiences — from creative stall designs and fabrication to engaging conferences, launches and corporate gatherings.',
       heroImage: '../../assets/Events%20%26%20Exhibitions/events-exhibitions.png',
-      heroTitle: 'Memorable experiences that make every [[event moment]] count.',
-      heroLead: 'Bring your audience closer with purposeful event kits, exhibition details and branded experiences built around your objectives.',
-      featureTitle: 'Why Events Matter?',
+      heroTitle: 'Experiences designed for every [[exhibition]].',
+      heroLead: 'We conceptualise and execute impactful events and exhibition experiences — from creative stall designs and fabrication to engaging conferences, launches and corporate gatherings.',
+      featureTitle: 'Why Events & Exhibitions Matter?',
+      solutionsKicker: 'OUR OFFERINGS',
       solutionsTitle: 'Experiences Designed for Every [[Exhibition]]',
-      solutionsLead: 'Create consistent, memorable touchpoints that help your event stand out before, during and after the show.',
+      solutionsLead: 'We conceptualise and execute impactful events and exhibition experiences — from creative stall designs and fabrication to engaging conferences, launches and corporate gatherings.',
       cards: [
-        ['Event Starter Kits', 'Branded essentials that set the tone for a smooth and memorable event.', 'icon-calendar', 'Events%20%26%20Exhibitions/events-event-starter-kits.png'],
-        ['Exhibition Displays', 'High-impact visual details that help your space attract the right audience.', 'icon-layers', 'Events%20%26%20Exhibitions/events-exhibition-displays.png', 'Events%20%26%20Exhibitions/events-exhibition-displays1.png'],
-        ['Conference Gifting', 'Useful, considered gifts that keep your brand part of the conversation.', 'icon-gift', 'Events%20%26%20Exhibitions/events-conference-gifting.png'],
-        ['Launch Experiences', 'Coordinated launch moments designed to create attention and excitement.', 'icon-bulb', 'Events%20%26%20Exhibitions/events-launch-experiences.png'],
-        ['Booth Essentials', 'Practical branded accessories that make your team and space work better.', 'icon-gear', 'Events%20%26%20Exhibitions/events-booth-essentials.png'],
-        ['Event Merchandise', 'Custom merchandise that turns event energy into lasting brand recall.', 'icon-megaphone', 'Events%20%26%20Exhibitions/events-event-merchandise.png']
+        ['Stall Designing', 'Creative, customised stall concepts that bring your brand identity to life.', 'icon-layers', 'Events%20%26%20Exhibitions/events-exhibition-displays.png', 'Events%20%26%20Exhibitions/events-exhibition-displays1.png'],
+        ['Stall Fabrication', 'End-to-end fabrication and on-site execution of exhibition stalls.', 'icon-gear', 'Events%20%26%20Exhibitions/events-booth-essentials.png'],
+        ['Live Conference Gifting', 'Personalised gifting experiences that engage delegates and create memorable moments.', 'icon-gift', 'Events%20%26%20Exhibitions/events-conference-gifting.png'],
+        ['Product Launch Events', 'Well-planned launch experiences to showcase products and build brand excitement.', 'icon-bulb', 'Events%20%26%20Exhibitions/events-launch-experiences.png'],
+        ['Annual Meetings', 'Seamless event planning and execution for corporate annual meets and business gatherings.', 'icon-calendar', 'Events%20%26%20Exhibitions/events-event-starter-kits.png'],
+        ['Continuing Medical Education (CME)', 'Organising professional medical education programmes and engaging experiences for healthcare professionals.', 'icon-stethoscope', 'Events%20%26%20Exhibitions/events-event-merchandise.png']
+      ],
+      gallery: [
+        {
+          title: 'Stall Designing',
+          images: [
+            '../../assets/event%20gallery/1.png',
+            '../../assets/event%20gallery/1.1.png',
+            '../../assets/event%20gallery/1.2.png',
+            '../../assets/event%20gallery/1.3.png'
+          ]
+        },
+        {
+          title: 'Stall Fabrication',
+          images: [
+            '../../assets/event%20gallery/2.png',
+            '../../assets/event%20gallery/2.1.png',
+            '../../assets/event%20gallery/2.2.png',
+            '../../assets/event%20gallery/2.3.png'
+          ]
+        },
+        {
+          title: 'Live Conference Gifting',
+          images: [
+            '../../assets/event%20gallery/3.png',
+            '../../assets/event%20gallery/3.1.png',
+            '../../assets/event%20gallery/3.2.png',
+            '../../assets/event%20gallery/3.3.png'
+          ]
+        },
+        {
+          title: 'Product Launch Events',
+          images: [
+            '../../assets/event%20gallery/4.png',
+            '../../assets/event%20gallery/4.1.png',
+            '../../assets/event%20gallery/4.2.png',
+            '../../assets/event%20gallery/4.3.png'
+          ]
+        },
+        {
+          title: 'Continuing Medical Education (CME)',
+          images: [
+            '../../assets/event%20gallery/5.png',
+            '../../assets/event%20gallery/5.1.png',
+            '../../assets/event%20gallery/5.2.png'
+          ]
+        }
       ]
     },
     branding: {
@@ -135,7 +182,7 @@
 
     const solutionTitle = document.querySelector('.pi-solutions-title');
     if (solutionTitle) solutionTitle.innerHTML = highlight(config.solutionsTitle);
-    setText('.pi-solutions-kicker-text', 'WHAT WE CREATE');
+    setText('.pi-solutions-kicker-text', config.solutionsKicker || 'WHAT WE CREATE');
     setText('.pi-solutions-lead', config.solutionsLead);
 
     document.querySelectorAll('.pi-solution-card').forEach((card, index) => {
@@ -179,10 +226,154 @@
       }
     });
 
-    // The reel and Gimmicks-specific copy belong only to the standalone Gimmicks page.
-    // Restore the shared process section for the other category detail pages.
+    // Keep the live project gallery on Events & Exhibitions only.
     const reelSection = document.querySelector('.pi-reel-section');
-    if (reelSection) reelSection.remove();
+    if (reelSection) {
+      if (pageKey !== 'events') {
+        reelSection.remove();
+      } else {
+        const galleryHeader = reelSection.querySelector('.pi-reel-header');
+        if (galleryHeader) {
+          const galleryKickerText = galleryHeader.querySelector('.pi-solutions-kicker-text');
+          if (galleryKickerText) galleryKickerText.textContent = 'OUR WORK';
+          const galleryTitle = galleryHeader.querySelector('h2');
+          if (galleryTitle) galleryTitle.innerHTML = 'Live Project<br /><span class="highlight-yellow">Gallery</span>';
+          const galleryLead = galleryHeader.querySelector('p');
+          if (galleryLead) galleryLead.textContent = 'Explore live project photographs from our exhibitions, launches, conferences and corporate gatherings.';
+        }
+
+        const gallery = config.gallery || [];
+        const galleryModal = document.createElement('div');
+        galleryModal.className = 'event-gallery-modal';
+        galleryModal.hidden = true;
+        galleryModal.innerHTML = `
+          <div class="event-gallery-backdrop" data-gallery-close></div>
+          <div class="event-gallery-dialog" role="dialog" aria-modal="true" aria-label="Project image viewer">
+            <button class="event-gallery-close" type="button" data-gallery-close aria-label="Close project gallery">&times;</button>
+            <button class="event-gallery-nav event-gallery-prev" type="button" data-gallery-prev aria-label="Previous image">&#8592;</button>
+            <img class="event-gallery-modal-image" alt="" />
+            <button class="event-gallery-nav event-gallery-next" type="button" data-gallery-next aria-label="Next image">&#8594;</button>
+            <div class="event-gallery-thumbs" aria-label="Project images"></div>
+          </div>`;
+        document.body.appendChild(galleryModal);
+
+        const modalImage = galleryModal.querySelector('.event-gallery-modal-image');
+        const modalThumbs = galleryModal.querySelector('.event-gallery-thumbs');
+        const previousButton = galleryModal.querySelector('[data-gallery-prev]');
+        const nextButton = galleryModal.querySelector('[data-gallery-next]');
+        let activeProject = null;
+        let activeImageIndex = 0;
+
+        const renderGalleryImage = () => {
+          if (!activeProject) return;
+          const imageCount = activeProject.images.length;
+          activeImageIndex = (activeImageIndex + imageCount) % imageCount;
+          const imagePath = activeProject.images[activeImageIndex];
+          modalImage.src = imagePath;
+          modalImage.alt = `${activeProject.title} project image ${activeImageIndex + 1}`;
+          previousButton.hidden = imageCount < 2;
+          nextButton.hidden = imageCount < 2;
+          modalThumbs.replaceChildren();
+          activeProject.images.forEach((thumbnailPath, index) => {
+            const thumbnailButton = document.createElement('button');
+            thumbnailButton.className = 'event-gallery-thumb';
+            thumbnailButton.type = 'button';
+            thumbnailButton.setAttribute('aria-label', `View ${activeProject.title} image ${index + 1}`);
+            thumbnailButton.classList.toggle('is-active', index === activeImageIndex);
+            const thumbnail = document.createElement('img');
+            thumbnail.src = thumbnailPath;
+            thumbnail.alt = '';
+            thumbnail.loading = 'lazy';
+            thumbnailButton.appendChild(thumbnail);
+            thumbnailButton.addEventListener('click', () => {
+              activeImageIndex = index;
+              renderGalleryImage();
+            });
+            modalThumbs.appendChild(thumbnailButton);
+          });
+        };
+
+        const closeGallery = () => {
+          galleryModal.hidden = true;
+          document.body.classList.remove('event-gallery-open');
+        };
+
+        const openGallery = (project, startIndex = 0) => {
+          activeProject = project;
+          activeImageIndex = startIndex;
+          galleryModal.hidden = false;
+          document.body.classList.add('event-gallery-open');
+          renderGalleryImage();
+          galleryModal.querySelector('.event-gallery-close').focus();
+        };
+
+        galleryModal.querySelectorAll('[data-gallery-close]').forEach((closeTrigger) => {
+          closeTrigger.addEventListener('click', closeGallery);
+        });
+        previousButton.addEventListener('click', () => {
+          activeImageIndex -= 1;
+          renderGalleryImage();
+        });
+        nextButton.addEventListener('click', () => {
+          activeImageIndex += 1;
+          renderGalleryImage();
+        });
+        document.addEventListener('keydown', (event) => {
+          if (galleryModal.hidden) return;
+          if (event.key === 'Escape') closeGallery();
+          if (event.key === 'ArrowLeft') {
+            activeImageIndex -= 1;
+            renderGalleryImage();
+          }
+          if (event.key === 'ArrowRight') {
+            activeImageIndex += 1;
+            renderGalleryImage();
+          }
+        });
+
+        reelSection.querySelectorAll('.pi-reel-card').forEach((card, index) => {
+          const item = gallery[index];
+          card.hidden = !item;
+          if (!item) return;
+
+          card.classList.add('event-gallery-card');
+          card.setAttribute('aria-label', `${item.title}. Open project images.`);
+          card.setAttribute('role', 'button');
+          card.tabIndex = 0;
+          const reelVideo = card.querySelector('.pi-reel-video');
+          if (reelVideo) reelVideo.remove();
+          const reelEmpty = card.querySelector('.pi-reel-empty');
+          if (reelEmpty) reelEmpty.remove();
+
+          let cardImage = card.querySelector('.pi-gallery-image');
+          if (!cardImage) {
+            cardImage = document.createElement('img');
+            cardImage.className = 'pi-gallery-image';
+            card.insertBefore(cardImage, card.firstChild);
+          }
+          cardImage.src = item.images[0];
+          cardImage.alt = `${item.title} project gallery`;
+          cardImage.loading = 'lazy';
+          let cardImageIndex = 0;
+          if (item.images.length > 1) {
+            window.setInterval(() => {
+              cardImageIndex = (cardImageIndex + 1) % item.images.length;
+              cardImage.src = item.images[cardImageIndex];
+            }, 3000);
+          }
+
+          const caption = card.querySelector('.pi-reel-caption');
+          if (caption) caption.remove();
+          card.addEventListener('click', () => openGallery(item, cardImageIndex));
+          card.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              openGallery(item, cardImageIndex);
+            }
+          });
+        });
+      }
+    }
     document.querySelectorAll('.gimmicks-only-section').forEach((section) => section.remove());
 
     const processKicker = document.querySelector('.detail-process-heading .detail-kicker');
