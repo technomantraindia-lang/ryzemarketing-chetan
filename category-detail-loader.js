@@ -16,6 +16,20 @@
       solutionsTitle: 'Curated Gifting for Every [[Relationship]]',
       solutionsLead: 'We offer customised corporate gifting solutions that help businesses appreciate people, strengthen relationships and create lasting brand impressions.',
       catalogueUrl: '',
+      brandLogos: [
+        ['borosil', 'Borosil'],
+        ['cello', 'Cello'],
+        ['laopala', 'La Opala'],
+        ['luxat', 'Luxat'],
+        ['milton', 'Milton'],
+        ['yera', 'Yera Glassware'],
+        ['welspun', 'Welspun'],
+        ['mafatlal', 'Mafatlal'],
+        ['dibha', 'Dibha'],
+        ['easycare', 'Easycare'],
+        ['vip', 'VIP Happy Journey'],
+        ['treo', 'Cello Treo']
+      ],
       cards: [
         ['Branded Gifts', 'Customised merchandise and utility products featuring your brand identity.', 'icon-gift', 'Corporate%20Gifting/Premium%20Drinkware.png'],
         ['Festival Hampers', 'Thoughtfully curated hampers for festive celebrations and corporate occasions.', 'icon-calendar', 'Corporate%20Gifting/Festive%20Gift%20Boxes.png'],
@@ -186,10 +200,24 @@
     setText('.pi-solutions-kicker-text', config.solutionsKicker || 'WHAT WE CREATE');
     setText('.pi-solutions-lead', config.solutionsLead);
 
-    const corporateBrandsSection = document.querySelector('.corporate-brands-section');
-    if (pageKey !== 'corporate') {
-      corporateBrandsSection?.remove();
-    } else {
+    if (pageKey === 'corporate') {
+      const corporateBrandsSection = document.createElement('section');
+      corporateBrandsSection.className = 'brands-section corporate-brands-section';
+      corporateBrandsSection.id = 'corporate-brands';
+      corporateBrandsSection.setAttribute('aria-labelledby', 'corporate-brands-title');
+      corporateBrandsSection.innerHTML = `
+        <div class="brands-inner">
+          <p class="brands-kicker"><span></span>CURATED PRODUCT BRANDS<span></span></p>
+          <h2 id="corporate-brands-title">Brands Available for<br /><em>Corporate Gifting</em></h2>
+          <div class="brands-panel">
+            ${config.brandLogos.map(([fileName, brandName]) => `
+              <a class="brand-logo corporate-brand-link" data-catalogue-link href="#corporate-catalogue" aria-label="View ${brandName} catalogue">
+                <img src="../../assets/branch/${fileName}.png" alt="${brandName}" loading="lazy" />
+              </a>`).join('')}
+          </div>
+        </div>`;
+      document.querySelector('.pi-reel-section')?.before(corporateBrandsSection);
+
       document.querySelectorAll('[data-catalogue-link]').forEach((link) => {
         if (config.catalogueUrl) {
           link.href = config.catalogueUrl;
