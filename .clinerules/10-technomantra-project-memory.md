@@ -4,9 +4,9 @@
 
 - Workspace: ryze marketing
 - Technology: HTML/CSS/JavaScript
-- Active file at refresh: None
+- Active file at refresh: index.html
 - Local code graph: 12 files · 12 edges · 0 matched flows
-- Refreshed: 2026-12-02T04:31:49.395Z
+- Refreshed: 2026-12-02T09:55:51.544Z
 
 ## Framework Intelligence (V4.7.8)
 - Profiles: html-static
@@ -32,8 +32,8 @@
 - pages/contact.html
 
 ## High-value project files
-- pages/contact.html
 - index.html
+- pages/contact.html
 - pages/about.html
 - pages/deatilspage/Branding & Marketing.html
 - pages/deatilspage/Corporate Gifting.html

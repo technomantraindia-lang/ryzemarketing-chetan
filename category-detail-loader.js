@@ -15,6 +15,7 @@
       solutionsKicker: 'OUR OFFERINGS',
       solutionsTitle: 'Curated Gifting for Every [[Relationship]]',
       solutionsLead: 'We offer customised corporate gifting solutions that help businesses appreciate people, strengthen relationships and create lasting brand impressions.',
+      catalogueUrl: '',
       cards: [
         ['Branded Gifts', 'Customised merchandise and utility products featuring your brand identity.', 'icon-gift', 'Corporate%20Gifting/Premium%20Drinkware.png'],
         ['Festival Hampers', 'Thoughtfully curated hampers for festive celebrations and corporate occasions.', 'icon-calendar', 'Corporate%20Gifting/Festive%20Gift%20Boxes.png'],
@@ -184,6 +185,24 @@
     if (solutionTitle) solutionTitle.innerHTML = highlight(config.solutionsTitle);
     setText('.pi-solutions-kicker-text', config.solutionsKicker || 'WHAT WE CREATE');
     setText('.pi-solutions-lead', config.solutionsLead);
+
+    const corporateBrandsSection = document.querySelector('.corporate-brands-section');
+    if (pageKey !== 'corporate') {
+      corporateBrandsSection?.remove();
+    } else {
+      document.querySelectorAll('[data-catalogue-link]').forEach((link) => {
+        if (config.catalogueUrl) {
+          link.href = config.catalogueUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+        } else {
+          link.removeAttribute('target');
+          link.removeAttribute('rel');
+          link.setAttribute('aria-disabled', 'true');
+          link.addEventListener('click', (event) => event.preventDefault());
+        }
+      });
+    }
 
     document.querySelectorAll('.pi-solution-card').forEach((card, index) => {
       const item = config.cards[index];

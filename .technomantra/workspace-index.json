@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-02T04:31:49.041Z",
-  "reason": "files renamed",
+  "builtAt": "2026-12-02T09:56:00.139Z",
+  "reason": "startup",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 27,
-    "rescanned": 3,
+    "reused": 24,
+    "rescanned": 6,
     "skipped": 0
   },
   "files": [
@@ -52,29 +52,29 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 2091,
-      "mtimeMs": 1796185907007.2734,
-      "hash": "a8ba0d09df78e2d6d6606bf38cf98edadd7649a693ada76ecb093aff0b79c4b3",
+      "size": 2097,
+      "mtimeMs": 1796205351546.1538,
+      "hash": "692324f0d6dc4902401c8d3fd56283c01a633be2074a5987051bf5d8d178982c",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
-      "size": 3759,
-      "mtimeMs": 1796185906997.2637,
-      "hash": "b6fccca46c827deb287fb0413a5327462df2010bcf54a923d2bd9a7845c71469",
+      "size": 3806,
+      "mtimeMs": 1796205351545.4033,
+      "hash": "64c0dd3c8884fa51b34c57dbd509441e3e1ec3a6ac19cecb3212e4c2fb2892cc",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796185906630.1567,
-      "hash": "513f9814ff5ae42da07dbe56e4f92c4bfc55345ee4efdd48666d9e360f81e2b6",
+      "mtimeMs": 1796185909194.711,
+      "hash": "9ac28089d6d776e1026c41267df719bab63c686ec5c28ac8de1332d4cd19cd08",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
       "size": 2538,
-      "mtimeMs": 1796183276299.1233,
+      "mtimeMs": 1796205359858.2363,
       "hash": "53e442c0a63ca7e241d76d72fcc537936d6ab71fb541c53d47c2a2fc598df43e",
       "locators": []
     },
@@ -136,9 +136,9 @@
     },
     {
       "path": "category-detail-loader.js",
-      "size": 17926,
-      "mtimeMs": 1796184045180.11,
-      "hash": "6bb03a7dee74bcdd533a9d47e5a71a240b3401a3afbeb58053d0f4c57555189c",
+      "size": 23564,
+      "mtimeMs": 1796186961858.9116,
+      "hash": "d39bdbff088a6cc417a7d707386731daeda17e33228a2f69a55a87b9255ee8ab",
       "locators": []
     },
     {
@@ -3026,9 +3026,9 @@
     },
     {
       "path": "styles.css",
-      "size": 448849,
-      "mtimeMs": 1796184340822.3027,
-      "hash": "2865151c8fa3232393f87201d84119e4ef063d214897472e47c93d73415ce99e",
+      "size": 453442,
+      "mtimeMs": 1796186876450.7522,
+      "hash": "4e683b90503dca03dd58e7f85d199daaed32a10906efe7f9c611015c9254b026",
       "locators": [
         {
           "kind": "custom-property",
@@ -3083,352 +3083,352 @@
         {
           "kind": "selector",
           "name": ".category-loading-screen",
-          "line": 55
+          "line": 63
         },
         {
           "kind": "property-use",
           "name": "--ink",
-          "line": 62
+          "line": 70
         },
         {
           "kind": "selector",
           "name": ".site-page-loader",
-          "line": 68
+          "line": 76
         },
         {
           "kind": "selector",
           "name": ".site-page-loader.is-hidden",
-          "line": 75
+          "line": 83
         },
         {
           "kind": "selector",
           "name": ".category-loader-mark",
-          "line": 81
+          "line": 89
         },
         {
           "kind": "selector",
           "name": ".category-loader-mark::after",
-          "line": 91
+          "line": 99
         },
         {
           "kind": "selector",
           "name": ".category-loader-mark img",
-          "line": 106
+          "line": 114
         },
         {
           "kind": "selector",
           "name": ".category-loader-ring",
-          "line": 117
+          "line": 125
         },
         {
           "kind": "property-use",
           "name": "--yellow",
-          "line": 121
-        },
-        {
-          "kind": "selector",
-          "name": ".category-loading-screen p",
-          "line": 127
-        },
-        {
-          "kind": "property-use",
-          "name": "--muted",
           "line": 129
         },
         {
           "kind": "selector",
-          "name": ".category-loader-dots",
+          "name": ".category-loading-screen p",
           "line": 135
+        },
+        {
+          "kind": "property-use",
+          "name": "--muted",
+          "line": 137
+        },
+        {
+          "kind": "selector",
+          "name": ".category-loader-dots",
+          "line": 143
         },
         {
           "kind": "selector",
           "name": ".category-loader-dots i",
-          "line": 141
+          "line": 149
         },
         {
           "kind": "property-use",
           "name": "--yellow-dark",
-          "line": 146
+          "line": 154
         },
         {
           "kind": "selector",
           "name": ".category-loader-dots i:nth-child(2)",
-          "line": 150
+          "line": 158
         },
         {
           "kind": "selector",
           "name": ".category-loader-dots i:nth-child(3)",
-          "line": 151
+          "line": 159
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-section",
-          "line": 183
+          "line": 191
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-section::after",
-          "line": 194
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-marketing-section::before",
           "line": 202
         },
         {
           "kind": "selector",
+          "name": ".pharma-marketing-section::before",
+          "line": 210
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-section-glow",
-          "line": 222
+          "line": 230
         },
         {
           "kind": "selector",
           "name": ".pharma-section-glow-left",
-          "line": 229
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-section-glow-right",
           "line": 237
         },
         {
           "kind": "selector",
-          "name": ".pharma-marketing-inner",
+          "name": ".pharma-section-glow-right",
           "line": 245
         },
         {
           "kind": "selector",
+          "name": ".pharma-marketing-inner",
+          "line": 253
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-marketing-visual",
-          "line": 256
+          "line": 264
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-backdrop",
-          "line": 261
+          "line": 269
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-backdrop::after",
-          "line": 270
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-visual-main",
           "line": 278
         },
         {
           "kind": "selector",
+          "name": ".pharma-visual-main",
+          "line": 286
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-visual-main img",
-          "line": 293
+          "line": 301
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-card span",
-          "line": 303
+          "line": 311
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-label",
-          "line": 312
+          "line": 320
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-label .ui-icon",
-          "line": 324
+          "line": 332
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-card",
-          "line": 329
+          "line": 337
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-card img",
-          "line": 340
+          "line": 348
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-card-top",
-          "line": 354
+          "line": 362
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-card-bottom",
-          "line": 360
+          "line": 368
         },
         {
           "kind": "selector",
           "name": ".pharma-visual-orbit",
-          "line": 366
+          "line": 374
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-copy",
-          "line": 380
+          "line": 388
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-kicker",
-          "line": 384
+          "line": 392
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-kicker span",
-          "line": 395
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-marketing-copy h2",
           "line": 403
         },
         {
           "kind": "selector",
+          "name": ".pharma-marketing-copy h2",
+          "line": 411
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-marketing-copy h2 em",
-          "line": 414
+          "line": 422
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-lead",
-          "line": 419
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-service-list",
           "line": 427
         },
         {
           "kind": "selector",
+          "name": ".pharma-service-list",
+          "line": 435
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-service-list span",
-          "line": 434
+          "line": 442
         },
         {
           "kind": "selector",
           "name": ".pharma-service-list .ui-icon",
-          "line": 449
+          "line": 457
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-actions",
-          "line": 459
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-marketing-actions .button",
           "line": 467
         },
         {
           "kind": "selector",
+          "name": ".pharma-marketing-actions .button",
+          "line": 475
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-text-link",
-          "line": 482
+          "line": 490
         },
         {
           "kind": "selector",
           "name": ".pharma-marketing-actions .button-icon",
-          "line": 497
+          "line": 505
         },
         {
           "kind": "property-use",
           "name": "--sans",
-          "line": 589
+          "line": 597
         },
         {
           "kind": "selector",
           "name": ".svg-sprite",
-          "line": 609
+          "line": 617
         },
         {
           "kind": "selector",
           "name": ".marquee-icon",
-          "line": 621
+          "line": 629
         },
         {
           "kind": "selector",
           "name": ".social-icon",
-          "line": 631
+          "line": 639
         },
         {
           "kind": "selector",
           "name": ".button-icon",
-          "line": 635
+          "line": 643
         },
         {
           "kind": "selector",
           "name": ".nav-chevron",
-          "line": 641
+          "line": 649
         },
         {
           "kind": "selector",
           "name": ".container",
-          "line": 648
+          "line": 656
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero",
-          "line": 655
+          "line": 663
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero::after",
-          "line": 662
+          "line": 670
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero-inner",
-          "line": 674
+          "line": 682
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero-copy",
-          "line": 683
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-page-hero-copy .pharma-marketing-kicker",
-          "line": 687
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-page-hero-copy h1",
           "line": 691
         },
         {
           "kind": "selector",
+          "name": ".pharma-page-hero-copy .pharma-marketing-kicker",
+          "line": 695
+        },
+        {
+          "kind": "selector",
+          "name": ".pharma-page-hero-copy h1",
+          "line": 699
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-page-section-heading h2 em",
-          "line": 702
+          "line": 710
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero-copy > p:not(.pharma-marketing-kicker)",
-          "line": 707
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-page-hero-copy .pharma-marketing-actions",
           "line": 715
         },
         {
           "kind": "selector",
-          "name": ".pharma-page-hero-copy .pharma-text-link",
-          "line": 719
-        },
-        {
-          "kind": "selector",
-          "name": ".pharma-page-hero-visual",
+          "name": ".pharma-page-hero-copy .pharma-marketing-actions",
           "line": 723
         },
         {
           "kind": "selector",
+          "name": ".pharma-page-hero-copy .pharma-text-link",
+          "line": 727
+        },
+        {
+          "kind": "selector",
+          "name": ".pharma-page-hero-visual",
+          "line": 731
+        },
+        {
+          "kind": "selector",
           "name": ".pharma-page-hero-visual img",
-          "line": 734
+          "line": 742
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero-note",
-          "line": 743
+          "line": 751
         },
         {
           "kind": "selector",
           "name": ".pharma-page-hero-note strong",
-          "line": 758
+          "line": 766
         }
       ]
     }

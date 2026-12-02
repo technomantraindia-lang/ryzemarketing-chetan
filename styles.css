@@ -4313,6 +4313,21 @@ button {
   filter: saturate(1.08)
 }
 
+.corporate-brands-section {
+  padding-top: 72px;
+  padding-bottom: 84px;
+  background: linear-gradient(180deg, #fff 0%, #fffdf5 100%)
+}
+
+.corporate-brand-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.corporate-brand-link[aria-disabled="true"] {
+  cursor: default;
+}
+
 .brand-logo:nth-child(2) img,
 .brand-logo:nth-child(5) img,
 .brand-logo:nth-child(6) img,
