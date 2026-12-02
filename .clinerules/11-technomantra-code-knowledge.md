@@ -5,11 +5,11 @@
 - Indexed source files: 12
 - Structural edges: 12
 - Matched end-to-end flows: 0
-- Updated: 2026-12-02T09:55:51.542Z
+- Updated: 2026-12-02T10:16:02.106Z
 
 ## Dependency edges
-- IMPORT index.html -> styles.css, script.js
 - IMPORT pages/contact.html -> styles.css, script.js
+- IMPORT index.html -> styles.css, script.js
 - IMPORT pages/about.html -> styles.css, script.js
 - IMPORT pages/deatilspage/Branding & Marketing.html -> styles.css, category-detail-loader.js
 - IMPORT pages/deatilspage/Corporate Gifting.html -> styles.css, category-detail-loader.js
@@ -28,8 +28,8 @@
 - SYMBOL script.js: populateServiceOptions, openEnquiryModal, closeEnquiryModal, closeVerticalsDropdown, closePortfolioDetail, openPortfolioDetail, openPortfolio, showHeroSlide, getScrollStep, updateActiveDot
 
 ## UI/style selectors
-- UI index.html: #icon-chevron, #icon-layers, #icon-users, #icon-arrow, #icon-diamond, #icon-sliders, #icon-bulb, #icon-chat, #icon-box, #icon-calendar-check, #icon-chart, #icon-target, #icon-mountain, #icon-building
 - UI pages/contact.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
+- UI index.html: #icon-chevron, #icon-layers, #icon-users, #icon-arrow, #icon-diamond, #icon-sliders, #icon-bulb, #icon-chat, #icon-box, #icon-calendar-check, #icon-chart, #icon-target, #icon-mountain, #icon-building
 - UI pages/about.html: #icon-chevron, #icon-arrow, #icon-pin, #icon-phone, #icon-mail, #icon-linkedin, #icon-instagram, #icon-youtube, #icon-gift, #icon-handshake, #icon-diamond, #icon-medical, #icon-calendar, #icon-megaphone
 - UI pages/deatilspage/Branding & Marketing.html: .detail-page, .personalised-inputs-page, .category-loader-page, .category-loading-screen, .category-loader-mark, .category-loader-ring, .category-loader-dots
 - UI pages/deatilspage/Corporate Gifting.html: .detail-page, .personalised-inputs-page, .category-loader-page, .category-loading-screen, .category-loader-mark, .category-loader-ring, .category-loader-dots
