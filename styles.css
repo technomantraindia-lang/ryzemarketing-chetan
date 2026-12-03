@@ -5201,7 +5201,7 @@ button {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
-  align-items: stretch
+  align-items: start
 }
 
 .vertical-reference-card {
@@ -5249,12 +5249,13 @@ button {
   display: flex;
   flex: 1;
   flex-direction: column;
-  min-height: 391px;
+  min-height: 250px;
   margin-top: -19px;
   padding: 47px 24px 22px;
   overflow: visible;
   border-radius: 26px;
-  background: linear-gradient(180deg, #fff 0%, #fffefa 100%)
+  background: linear-gradient(180deg, #fff 0%, #fffefa 100%);
+  transition: min-height .45s ease, background .35s ease
 }
 
 .vertical-reference-body::after {
@@ -5309,12 +5310,35 @@ button {
   z-index: 1;
   display: grid;
   gap: 8px;
+  max-height: 0;
   margin: 0;
   padding: 0;
   list-style: none;
   color: #18212c;
   font-size: 14px;
-  line-height: 1.25
+  line-height: 1.25;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(10px);
+  visibility: hidden;
+  transition: max-height .45s ease, opacity .3s ease, transform .35s ease, visibility .35s ease
+}
+
+.vertical-reference-card:hover .vertical-reference-body ul,
+.vertical-reference-card:focus-visible .vertical-reference-body ul,
+.vertical-reference-card:focus-within .vertical-reference-body ul {
+  max-height: 260px;
+  margin-bottom: 17px;
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible
+}
+
+.vertical-reference-card:hover .vertical-reference-body,
+.vertical-reference-card:focus-visible .vertical-reference-body,
+.vertical-reference-card:focus-within .vertical-reference-body {
+  min-height: 391px;
+  background: linear-gradient(180deg, #fff 0%, #fff8dd 100%)
 }
 
 .vertical-reference-body li {
@@ -11086,6 +11110,14 @@ pointer-events: auto;
 
 /* Business verticals mobile polish. */
 @media (max-width: 600px) {
+  .vertical-reference-body ul {
+    max-height: 260px;
+    margin-bottom: 17px;
+    opacity: 1;
+    transform: none;
+    visibility: visible;
+  }
+
   .verticals-showcase {
     padding: 58px 0 72px;
     background:

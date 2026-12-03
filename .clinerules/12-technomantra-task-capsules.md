@@ -34,11 +34,11 @@ The extension refreshes this file automatically. Prefer its concise state over o
 
 ## Recent files in this workspace/window
 - index.html
-- pages/contact.html
-- pages/about.html
-- pages/industries.html
-- pages/industry-detail.html
 - pages/portfolio.html
+- pages/industries.html
+- pages/about.html
+- pages/industry-detail.html
+- pages/contact.html
 - pages/deatilspage/Personalised Inputs.html
 - site-source/index.html
 - site-source/dist/index.html

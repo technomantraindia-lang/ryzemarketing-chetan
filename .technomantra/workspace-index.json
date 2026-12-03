@@ -1,8 +1,8 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-02T10:16:01.800Z",
-  "reason": "files renamed",
+  "builtAt": "2026-12-03T05:09:32.714Z",
+  "reason": "startup",
   "policy": {
     "localOnly": true,
     "sendFullIndexToAi": false,
@@ -10,8 +10,8 @@
     "incremental": true
   },
   "stats": {
-    "reused": 27,
-    "rescanned": 3,
+    "reused": 24,
+    "rescanned": 6,
     "skipped": 0
   },
   "files": [
@@ -53,29 +53,29 @@
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
       "size": 2091,
-      "mtimeMs": 1796206557235.0374,
-      "hash": "a42c06ccf68722e789ea4dc824b2af75638888b7a478428347179f89edb2066d",
+      "mtimeMs": 1796274560972.8613,
+      "hash": "d9471a322ecf08c11ee0f7b02f2e37a0521ab1ad4450cd13b6950e960ee44ad3",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
       "size": 3806,
-      "mtimeMs": 1796206557235.0374,
-      "hash": "a7d85b6d6148d73a66aef2c05191703968ca3b9305624c970027d9fa72c0d58f",
+      "mtimeMs": 1796274560972.8613,
+      "hash": "2110cacc8416a6054d65d72a9263f442718b384b5012bcc1f8e9c761073969fa",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796206556928.2805,
-      "hash": "0f7cbc55498cfb8f5b5fb5083b816c0452e34ab534443955a4fafbf3c461b896",
+      "mtimeMs": 1796206561810.2417,
+      "hash": "215ce515dd5ec00f3c21170e8c4eff3aa18d6affe3894155713ce3161af4631a",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
-      "size": 2538,
-      "mtimeMs": 1796205359858.2363,
-      "hash": "53e442c0a63ca7e241d76d72fcc537936d6ab71fb541c53d47c2a2fc598df43e",
+      "size": 2548,
+      "mtimeMs": 1796274572070.6887,
+      "hash": "5039db4a207d13aa1914ee1d350e1587814f5bfb78ac8e52371c826f2cffac9e",
       "locators": []
     },
     {
@@ -136,9 +136,9 @@
     },
     {
       "path": "category-detail-loader.js",
-      "size": 24253,
-      "mtimeMs": 1796205689478.7678,
-      "hash": "38d8bb326304095196113631a1d70fc590e06275af18f065158c26efce0d8b0b",
+      "size": 25586,
+      "mtimeMs": 1796207155659.1882,
+      "hash": "76935967d0dda061ad29171ca240bd081596c2e3d9aca9298362e5c51d6640ea",
       "locators": []
     },
     {
@@ -1496,9 +1496,9 @@
     },
     {
       "path": "pages/deatilspage/Personalised Inputs.html",
-      "size": 45591,
-      "mtimeMs": 1796205686072.153,
-      "hash": "538142dd3c9603df69c8ccdcd0b1c28b64485f939137aefc8d4817c8c3778ee1",
+      "size": 42521,
+      "mtimeMs": 1796207154581.1792,
+      "hash": "65062d20ff802b57da828656542551da17cb54cd933d151e2d2eed23d0c7946d",
       "locators": [
         {
           "kind": "class",
