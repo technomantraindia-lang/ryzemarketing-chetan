@@ -42,9 +42,9 @@
             <a href="../../index.html">Home</a>
             <a href="../about.html">About Us</a>
             <div class="nav-dropdown-wrap">
-              <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+              <a class="nav-dropdown-trigger" href="../product-categories.html" aria-haspopup="true" aria-expanded="false">
                 Our Solutions <svg class="nav-chevron"><use href="#icon-chevron" /></svg>
-              </button>
+              </a>
               <div class="nav-dropdown" role="menu">
                 <a class="active" href="./Personalised%20Inputs.html" role="menuitem">Gimmicks</a>
                 <a href="./Corporate%20Gifting.html" role="menuitem">Corporate Gifting</a>
@@ -704,5 +704,57 @@
     </div>
 
     <script src="../../script.js"></script>
+    <script>
+      (function () {
+        const cardsGrid = document.querySelector('.pi-solutions-grid');
+        const reelGrid = document.querySelector('.pi-reel-grid');
+        fetch('http://127.0.0.1:8000/api/solutions/gimmicks')
+          .then((res) => res.json())
+          .then((res) => {
+            const sol = res.data;
+            if (!sol) return;
+            if (cardsGrid && Array.isArray(sol.items)) {
+              const existingTitles = new Set([...cardsGrid.querySelectorAll('.pi-card-title')].map((el) => el.textContent.trim().toLowerCase()));
+              sol.items.forEach((item) => {
+                if (existingTitles.has(item.title.trim().toLowerCase())) return;
+                const card = document.createElement('article');
+                card.className = 'pi-solution-card';
+                card.innerHTML = `
+                  <div class="pi-card-content">
+                    <div class="pi-card-badge" aria-hidden="true">
+                      <svg class="pi-card-badge-icon"><use href="#icon-bulb" /></svg>
+                    </div>
+                    <h3 class="pi-card-title">${item.title}</h3>
+                    <p class="pi-card-desc">${item.description}</p>
+                  </div>
+                  <div class="pi-card-photo-wrap">
+                    <img class="pi-card-photo" src="${item.image_url}" alt="${item.title.replace(/"/g, '&quot;')}" loading="lazy" />
+                  </div>
+                  <div class="pi-card-corner-swoop" aria-hidden="true">
+                    <svg viewBox="0 0 60 60" fill="none" preserveAspectRatio="none">
+                      <path d="M 0,60 C 20,60 46,46 60,14 L 60,60 Z" fill="#ffc400" />
+                    </svg>
+                  </div>
+                `;
+                cardsGrid.appendChild(card);
+              });
+            }
+            if (reelGrid && Array.isArray(sol.media)) {
+              const existingVideos = new Set([...reelGrid.querySelectorAll('source')].map((el) => decodeURIComponent(el.getAttribute('src') || '').split('/').pop().toLowerCase()));
+              sol.media.forEach((m) => {
+                const fname = decodeURIComponent(m.media_url || '').split('/').pop().toLowerCase();
+                if (existingVideos.has(fname)) return;
+                const card = document.createElement('article');
+                card.className = 'pi-reel-card';
+                card.innerHTML = m.media_type === 'video'
+                  ? `<video class="pi-reel-video" autoplay muted loop playsinline controls preload="metadata"><source src="${m.media_url}" type="video/mp4" /></video><div class="pi-reel-swoop" aria-hidden="true"></div>`
+                  : `<img class="pi-reel-video" src="${m.media_url}" alt="${(m.title || 'Gimmick').replace(/"/g, '&quot;')}" style="object-fit: cover; width: 100%; height: 100%;" /><div class="pi-reel-swoop" aria-hidden="true"></div>`;
+                reelGrid.appendChild(card);
+              });
+            }
+          })
+          .catch(() => {});
+      })();
+    </script>
   </body>
 </html>

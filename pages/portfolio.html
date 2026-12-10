@@ -39,7 +39,7 @@
             <a href="../index.html">Home</a>
             <a href="./about.html">About Us</a>
             <div class="nav-dropdown-wrap">
-              <button class="nav-dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Our Solutions <svg class="nav-chevron"><use href="#icon-chevron" /></svg></button>
+              <a class="nav-dropdown-trigger" href="./product-categories.html" aria-haspopup="true" aria-expanded="false">Our Solutions <svg class="nav-chevron"><use href="#icon-chevron" /></svg></a>
               <div class="nav-dropdown" role="menu">
                 <a href="./deatilspage/Personalised%20Inputs.html" role="menuitem">Gimmicks</a>
                 <a href="./deatilspage/Corporate%20Gifting.html" role="menuitem">Corporate Gifting</a>
@@ -49,6 +49,7 @@
             </div>
             <a href="./industries.html">Industries We Serve</a>
             <a class="active" href="./portfolio.html">Our Portfolio</a>
+            <a href="./blog.html">Blog</a>
             <a href="./contact.html">Contact Us</a>
           </div>
           <a class="nav-cta" href="./contact.html#contact-form-section">Request a Quote <svg class="button-icon"><use href="#icon-arrow" /></svg></a>
@@ -212,5 +213,99 @@
     </footer>
 
     <script src="../script.js?v=20261127-portfolio-page-v3"></script>
+    <script>
+      (function () {
+        const API_URL = 'http://127.0.0.1:8000/api/portfolios';
+        const grid = document.querySelector('.portfolio-gallery-grid');
+        if (!grid) return;
+
+        const iconMap = {
+          'personalised-inputs': '#icon-stethoscope',
+          'corporate-gifting': '#icon-gift',
+          'events-exhibitions': '#icon-users',
+          'branding-marketing': '#icon-layers',
+        };
+
+        const modal = document.querySelector('#portfolioDetailModal');
+        const modalImg = document.querySelector('#portfolioDetailImage');
+        const modalCat = document.querySelector('#portfolioDetailCategory');
+        const modalTitle = document.querySelector('#portfolioDetailTitle');
+        const modalIntro = document.querySelector('#portfolioDetailIntro');
+        const modalFacts = document.querySelector('#portfolioDetailFacts');
+
+        fetch(API_URL)
+          .then((res) => res.json())
+          .then((res) => {
+            const items = res.data || [];
+            if (!items.length) return;
+
+            grid.innerHTML = '';
+            items.forEach((item) => {
+              const card = document.createElement('article');
+              card.className = 'portfolio-grid-card';
+              card.dataset.portfolioPopup = '';
+              card.dataset.portfolioCategory = item.category;
+
+              const iconHref = iconMap[item.category] || '#icon-layers';
+              const factsHtml = [
+                item.industry ? `<div><dt>Industry</dt><dd>${item.industry}</dd></div>` : '',
+                item.client_requirement ? `<div><dt>Client requirement</dt><dd>${item.client_requirement}</dd></div>` : '',
+                item.our_solution ? `<div><dt>Our solution</dt><dd>${item.our_solution}</dd></div>` : '',
+                item.execution ? `<div><dt>Execution</dt><dd>${item.execution}</dd></div>` : '',
+              ].join('');
+
+              card.innerHTML = `
+                <div class="portfolio-card-media">
+                  <img src="${item.image_url}" alt="${item.title.replace(/"/g, '&quot;')}" />
+                  <span class="portfolio-card-tag"><svg class="ui-icon"><use href="${iconHref}" /></svg>${item.category_label}</span>
+                </div>
+                <div class="portfolio-card-body">
+                  <h2>${item.title}</h2>
+                  <p>${item.short_description}</p>
+                  <button class="portfolio-card-link" type="button" data-portfolio-learn-more>View Case Study <svg class="button-icon"><use href="#icon-arrow" /></svg></button>
+                  <dl class="portfolio-case-facts" hidden>${factsHtml}</dl>
+                </div>
+              `;
+
+              const trigger = card.querySelector('[data-portfolio-learn-more]');
+              if (trigger && modal) {
+                trigger.addEventListener('click', (e) => {
+                  e.preventDefault();
+                  if (modalImg) { modalImg.src = item.image_url; modalImg.alt = item.title; }
+                  if (modalCat) modalCat.textContent = item.category_label;
+                  if (modalTitle) modalTitle.textContent = item.title;
+                  if (modalIntro) modalIntro.textContent = item.short_description;
+                  if (modalFacts) modalFacts.innerHTML = factsHtml;
+                  modal.classList.add('is-open');
+                  modal.setAttribute('aria-hidden', 'false');
+                  document.body.classList.add('portfolio-modal-open');
+                });
+              }
+
+              grid.appendChild(card);
+            });
+
+            // Re-bind filter buttons to newly rendered cards
+            const activeFilter = document.querySelector('[data-portfolio-filter].is-active');
+            const filterBtns = document.querySelectorAll('[data-portfolio-filter]');
+            const applyFilter = (selected) => {
+              grid.querySelectorAll('.portfolio-grid-card[data-portfolio-category]').forEach((c) => {
+                const show = selected === 'all' || c.dataset.portfolioCategory === selected;
+                c.classList.toggle('is-filtered-out', !show);
+              });
+            };
+            filterBtns.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+                applyFilter(btn.dataset.portfolioFilter);
+              });
+            });
+            if (activeFilter) applyFilter(activeFilter.dataset.portfolioFilter);
+          })
+          .catch(() => {
+            // Keep static fallback cards if backend is offline
+          });
+      })();
+    </script>
   </body>
 </html>

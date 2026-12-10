@@ -6,7 +6,7 @@
 - Indexed: 30 source files
 - Reused unchanged: 24
 - Rescanned: 6
-- Built: 2026-12-03T05:09:32.714Z
+- Built: 2026-12-04T08:31:50.427Z
 
 ## Retrieval policy
 - The native resolver reads the local index and injects at most five task-ranked candidate paths/locators.

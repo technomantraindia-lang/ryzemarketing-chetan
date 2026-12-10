@@ -1,7 +1,7 @@
 {
   "version": 2,
   "workspace": "ryze marketing",
-  "builtAt": "2026-12-03T05:09:32.714Z",
+  "builtAt": "2026-12-04T08:31:50.427Z",
   "reason": "startup",
   "policy": {
     "localOnly": true,
@@ -52,30 +52,30 @@
     },
     {
       "path": ".clinerules/10-technomantra-project-memory.md",
-      "size": 2091,
-      "mtimeMs": 1796274560972.8613,
-      "hash": "d9471a322ecf08c11ee0f7b02f2e37a0521ab1ad4450cd13b6950e960ee44ad3",
+      "size": 2097,
+      "mtimeMs": 1796373087489.998,
+      "hash": "52550c35157b515f69056cd5a958dfa8eee5000f399e4a13922974e37960d0e9",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-code-knowledge.md",
       "size": 3806,
-      "mtimeMs": 1796274560972.8613,
-      "hash": "2110cacc8416a6054d65d72a9263f442718b384b5012bcc1f8e9c761073969fa",
+      "mtimeMs": 1796373087488.1653,
+      "hash": "9d3cceb94d08f051cf5390fc1899dfda7c766cc3ff4416ee02cbb12e621dd77c",
       "locators": []
     },
     {
       "path": ".clinerules/11-technomantra-patch-index.md",
       "size": 708,
-      "mtimeMs": 1796206561810.2417,
-      "hash": "215ce515dd5ec00f3c21170e8c4eff3aa18d6affe3894155713ce3161af4631a",
+      "mtimeMs": 1796274572734.8225,
+      "hash": "a54f4622b2d14f7d798611d2b4c937fff895c588cf4458496e0e63ffe40aabea",
       "locators": []
     },
     {
       "path": ".clinerules/12-technomantra-task-capsules.md",
-      "size": 2548,
-      "mtimeMs": 1796274572070.6887,
-      "hash": "5039db4a207d13aa1914ee1d350e1587814f5bfb78ac8e52371c826f2cffac9e",
+      "size": 2538,
+      "mtimeMs": 1796373109250.2937,
+      "hash": "181cc6a86070822437a90e103209a71597bac7a5a55e5e521eeb2587c9b96f27",
       "locators": []
     },
     {
@@ -143,9 +143,9 @@
     },
     {
       "path": "index.html",
-      "size": 85999,
-      "mtimeMs": 1796127432530.8152,
-      "hash": "e309e28f729191c427e000bf339337ee99e030e657512cf9e8249cb30d1da00b",
+      "size": 86114,
+      "mtimeMs": 1796275311412.3152,
+      "hash": "e0f755672f0065f6679ab4ee5e177b078dde8edbf46b21f6ea2fc033bba2a53c",
       "locators": [
         {
           "kind": "class",
@@ -3026,9 +3026,9 @@
     },
     {
       "path": "styles.css",
-      "size": 453717,
-      "mtimeMs": 1796205692379.3748,
-      "hash": "bdd482988b8a71003fdb7827482a1ae151ec2c618d0eba24afbc0b769d595f38",
+      "size": 454700,
+      "mtimeMs": 1796275313500.314,
+      "hash": "ad4c4fbad8bba629e5a5870634190b48737bf5e0bba53b830eaf61da600256ad",
       "locators": [
         {
           "kind": "custom-property",

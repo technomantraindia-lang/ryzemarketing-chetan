@@ -50,7 +50,11 @@ if (verticalsDropdown && verticalsTrigger) {
     verticalsTrigger.setAttribute('aria-expanded', 'false');
   };
 
-  verticalsTrigger.addEventListener('click', () => {
+  verticalsTrigger.addEventListener('click', (event) => {
+    if (verticalsTrigger.tagName === 'A' && verticalsTrigger.getAttribute('href')) {
+      return;
+    }
+    event.preventDefault();
     const open = verticalsDropdown.classList.toggle('is-open');
     verticalsTrigger.setAttribute('aria-expanded', String(open));
   });
@@ -69,6 +73,34 @@ if (verticalsDropdown && verticalsTrigger) {
       verticalsTrigger.focus();
     }
   });
+
+  // Dynamically append admin-added Solutions to the "Our Solutions" header dropdown
+  const dropdownMenu = verticalsDropdown.querySelector('.nav-dropdown');
+  if (dropdownMenu) {
+    const path = window.location.pathname.replace(/\\/g, '/');
+    let detailBase = './pages/solution-detail.html';
+    if (path.includes('/pages/deatilspage/')) {
+      detailBase = '../solution-detail.html';
+    } else if (path.includes('/pages/')) {
+      detailBase = './solution-detail.html';
+    }
+
+    fetch('http://127.0.0.1:8000/api/solutions')
+      .then((res) => res.json())
+      .then((res) => {
+        const defaultSlugs = ['gimmicks', 'corporate-gifting', 'events-exhibitions', 'branding-marketing'];
+        const items = (res.data || []).filter((sol) => !defaultSlugs.includes(sol.slug));
+        items.forEach((sol) => {
+          const link = document.createElement('a');
+          link.href = detailBase + '?slug=' + encodeURIComponent(sol.slug);
+          link.setAttribute('role', 'menuitem');
+          link.textContent = sol.title;
+          link.addEventListener('click', closeVerticalsDropdown);
+          dropdownMenu.appendChild(link);
+        });
+      })
+      .catch(() => {});
+  }
 }
 
 const header = document.querySelector('[data-header]');

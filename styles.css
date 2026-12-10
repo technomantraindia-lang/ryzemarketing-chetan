@@ -11492,8 +11492,9 @@ pointer-events: auto;
 
   .arch-card {
     max-width: none;
-    min-height: 78px;
-    padding: 24px 8px 13px;
+    min-height: 68px;
+    padding: 22px 10px 14px;
+    justify-content: center;
     border-radius: 18px;
     border-width: 2px;
     box-shadow: 0 8px 18px rgba(255, 196, 0, .17), 0 3px 8px rgba(15, 23, 42, .05);
@@ -11512,8 +11513,12 @@ pointer-events: auto;
   }
 
   .arch-card-title {
-    font-size: 11.5px;
-    line-height: 1.24;
+    font-size: 12px;
+    line-height: 1.28;
+  }
+
+  .arch-card-title br {
+    display: none;
   }
 
   .arch-card-corner-accent {

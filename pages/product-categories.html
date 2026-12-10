@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore all Ryze Marketing product categories and solutions across Gimmicks, Corporate Gifting, Events & Exhibitions, and Branding & Marketing." />
+    <title>Product Categories &amp; Solutions | Ryze Marketing</title>
+    <link rel="stylesheet" href="../styles.css?v=20261210-categories-v1" />
+    <style>
+      .categories-section {
+        padding: 64px 0 84px;
+        background: #fffdf8;
+      }
+      .categories-intro {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 32px;
+      }
+      .categories-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #8c6900;
+        margin-bottom: 10px;
+      }
+      .categories-kicker span {
+        width: 28px;
+        height: 2px;
+        background: #ffc400;
+        display: inline-block;
+      }
+      .categories-intro h2 {
+        font-size: clamp(28px, 4vw, 40px);
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.18;
+      }
+      .categories-intro h2 em {
+        font-style: normal;
+        color: #ffc400;
+      }
+      .categories-intro p {
+        margin-top: 10px;
+        color: #475569;
+        font-size: 15.5px;
+      }
+      .categories-filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 36px;
+      }
+      .cat-filter-btn {
+        padding: 10px 20px;
+        border-radius: 999px;
+        border: 1.5px solid #e2e8f0;
+        background: #fff;
+        color: #0f172a;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+      .cat-filter-btn:hover,
+      .cat-filter-btn.is-active {
+        background: #ffc400;
+        border-color: #ffc400;
+        color: #0f172a;
+        box-shadow: 0 6px 16px rgba(255, 196, 0, 0.26);
+      }
+      .categories-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+      }
+      .category-card {
+        position: relative;
+        background: linear-gradient(165deg, #ffffff 0%, #fffdf5 100%);
+        border: 1.5px solid rgba(255, 196, 0, 0.38);
+        border-radius: 22px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        color: inherit;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05), 0 0 0 3px rgba(255, 196, 0, 0.04);
+        transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+      }
+      .category-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 22px;
+        right: 22px;
+        height: 2px;
+        border-radius: 0 0 999px 999px;
+        background: linear-gradient(90deg, rgba(255, 196, 0, 0.15), rgba(255, 196, 0, 0.55), rgba(255, 196, 0, 0.15));
+        z-index: 2;
+      }
+      .category-card::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: 54px;
+        height: 54px;
+        background: #ffc400;
+        clip-path: path('M 0,54 C 20,54 42,38 54,10 L 54,54 Z');
+        opacity: 0.92;
+        transition: transform 0.3s ease;
+      }
+      .category-card:hover {
+        transform: translateY(-7px);
+        border-color: #ffc400;
+        box-shadow: 0 20px 40px rgba(255, 196, 0, 0.25), 0 8px 20px rgba(15, 23, 42, 0.08);
+      }
+      .category-card:hover::after {
+        transform: scale(1.1);
+      }
+      .category-card-media {
+        position: relative;
+        height: 205px;
+        margin: 14px 14px 0;
+        border-radius: 15px;
+        background: #f8fafc;
+        overflow: hidden;
+        border: 1px solid rgba(255, 196, 0, 0.28);
+      }
+      .category-card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.45s ease;
+      }
+      .category-card:hover .category-card-media img {
+        transform: scale(1.07);
+      }
+      .category-card-pill {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: #ffc400;
+        color: #0f172a;
+        padding: 4px 11px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+      }
+      .category-card-body {
+        padding: 18px 20px 22px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        position: relative;
+        z-index: 1;
+      }
+      .category-card-body h3 {
+        font-size: 19px;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 8px;
+        line-height: 1.25;
+      }
+      .category-card-body p {
+        font-size: 13.5px;
+        color: #475569;
+        line-height: 1.55;
+        flex: 1;
+        margin-bottom: 18px;
+      }
+      .category-explore-link {
+        align-self: flex-start;
+        background: #0f172a;
+        color: #ffc400;
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: background 0.25s ease, color 0.25s ease, gap 0.25s ease;
+      }
+      .category-card:hover .category-explore-link {
+        background: #ffc400;
+        color: #0f172a;
+        gap: 10px;
+      }
+      @media (max-width: 1100px) {
+        .categories-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 600px) {
+        .categories-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body class="portfolio-case-page">
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></symbol>
+      <symbol id="icon-medical" viewBox="0 0 24 24"><path d="M12 4v6M9 7h6M7 20c-2 0-3-1.5-3-3.5S5.5 13 8 13h8c2.5 0 4 1.5 4 3.5S18 20 16 20H7Z" /></symbol>
+      <symbol id="icon-gift" viewBox="0 0 24 24"><path d="M3 10h18v11H3zM2 7h20v3H2zM12 7v14M12 7H8.5a2.5 2.5 0 1 1 2.5-2.5V7ZM12 7h3.5A2.5 2.5 0 1 0 13 4.5V7Z" /></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h2M14 14h2M8 17h2" /></symbol>
+      <symbol id="icon-megaphone" viewBox="0 0 24 24"><path d="m4 11 12-5v12L4 14v-3Z" /><path d="M16 9h3v6h-3M7 15l2 5h3l-2-5" /></symbol>
+      <symbol id="icon-handshake" viewBox="0 0 24 24"><path d="m3 9 4-4 4 2 3-2 7 4-3 4-3-2-3 3-3-3-3 2-3-4Z" /><path d="m8 14 2 2M12 13l2 2M16 12l2 2" /></symbol>
+      <symbol id="icon-diamond" viewBox="0 0 24 24"><path d="m12 3 8 5-8 13L4 8l8-5Z" /><path d="m4 8h16M8 6l4 15 4-15" /></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.5 4-2 1.5a15 15 0 0 0 7 7l1.5-2 4 1.5v3c0 1-1 2-2 2C10.5 20 4 13.5 4 5c0-1 1-2 2-2Z" /></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 21s6-5.1 6-10a6 6 0 1 0-12 0c0 4.9 6 10 6 10Z" /><circle cx="12" cy="11" r="2" /></symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <div class="container nav-wrap">
+        <a class="brand" href="../index.html#top" aria-label="Ryze Marketing home">
+          <img class="logo-image" src="../assets/logo.png" alt="Ryze Marketing" />
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="./about.html">About Us</a>
+            <div class="nav-dropdown-wrap">
+              <a class="nav-dropdown-trigger active" href="./product-categories.html" aria-haspopup="true" aria-expanded="false">Our Solutions <svg class="nav-chevron"><use href="#icon-chevron" /></svg></a>
+              <div class="nav-dropdown" role="menu">
+                <a href="./deatilspage/Personalised%20Inputs.html" role="menuitem">Gimmicks</a>
+                <a href="./deatilspage/Corporate%20Gifting.html" role="menuitem">Corporate Gifting</a>
+                <a href="./deatilspage/Events%20%26%20Exhibitions.html" role="menuitem">Events &amp; Exhibitions</a>
+                <a href="./deatilspage/Branding%20%26%20Marketing.html" role="menuitem">Branding &amp; Marketing</a>
+              </div>
+            </div>
+            <a href="./industries.html">Industries We Serve</a>
+            <a href="./portfolio.html">Our Portfolio</a>
+            <a href="./blog.html">Blog</a>
+            <a href="./contact.html">Contact Us</a>
+          </div>
+          <a class="nav-cta" href="./contact.html#contact-form-section">Request a Quote <svg class="button-icon"><use href="#icon-arrow" /></svg></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-hero-section portfolio-contact-hero" aria-label="Product Categories Banner">
+        <div class="container">
+          <div class="contact-hero-inner">
+            <nav class="contact-breadcrumb" aria-label="Breadcrumbs">
+              <a href="../index.html">Home</a>
+              <span class="crumb-separator">&gt;</span>
+              <span class="crumb-current">Our Solutions &amp; Product Categories</span>
+            </nav>
+            <h1 class="contact-hero-title">Product <span>Categories</span></h1>
+            <p class="contact-hero-subtitle">Explore every solution across Gimmicks, Corporate Gifting, Events &amp; Exhibitions, and Branding &amp; Marketing.</p>
+            <div class="contact-hero-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories-section" aria-label="All Product Categories">
+        <div class="container">
+          <div class="categories-intro">
+            <h2>Our <em>Solutions</em></h2>
+            <p>Choose from our four core B2B solutions designed to elevate your brand across every touchpoint.</p>
+          </div>
+
+          <div class="categories-grid" id="categoriesGrid">
+            <!-- 1. Gimmicks -->
+            <a class="category-card" href="./deatilspage/Personalised%20Inputs.html">
+              <div class="category-card-media">
+                <img src="../assets/Personalised%20Inputs/personalised-inputs.png" alt="Personalised medical promotional inputs" loading="lazy" />
+                <span class="category-card-pill">01</span>
+              </div>
+              <div class="category-card-body">
+                <h3>Gimmicks</h3>
+                <p>Interactive promotional inputs — doctor inputs, pop-up &amp; 3D gimmicks, pull-out reveals, and custom desk utilities.</p>
+                <span class="category-explore-link">Explore Solution &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 2. Corporate Gifting -->
+            <a class="category-card" href="./deatilspage/Corporate%20Gifting.html">
+              <div class="category-card-media">
+                <img src="../assets/Corporate%20Gifting/corporate-gifting.png" alt="Corporate gifting products and gift set" loading="lazy" />
+                <span class="category-card-pill">02</span>
+              </div>
+              <div class="category-card-body">
+                <h3>Corporate Gifting</h3>
+                <p>Curated executive gift sets, custom hampers, employee welcome kits, festive boxes, and premium drinkware.</p>
+                <span class="category-explore-link">Explore Solution &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 3. Events & Exhibitions -->
+            <a class="category-card" href="./deatilspage/Events%20%26%20Exhibitions.html">
+              <div class="category-card-media">
+                <img src="../assets/Events%20%26%20Exhibitions/events-exhibitions.png" alt="Ryze exhibition stall and event experience" loading="lazy" />
+                <span class="category-card-pill">03</span>
+              </div>
+              <div class="category-card-body">
+                <h3>Events &amp; Exhibitions</h3>
+                <p>Exhibition stall design, booth essentials, conference gifting, event merchandise, and launch experiences.</p>
+                <span class="category-explore-link">Explore Solution &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 4. Branding & Marketing -->
+            <a class="category-card" href="./deatilspage/Branding%20%26%20Marketing.html">
+              <div class="category-card-media">
+                <img src="../assets/Branding%20%26%20Marketing/branding-marketing.png" alt="Branding and marketing design workspace" loading="lazy" />
+                <span class="category-card-pill">04</span>
+              </div>
+              <div class="category-card-body">
+                <h3>Branding &amp; Marketing</h3>
+                <p>Brand identity kits, campaign collateral, packaging &amp; print, promotional branding, and brand experiences.</p>
+                <span class="category-explore-link">Explore Solution &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="cta-reference" id="contact">
+      <div class="cta-reference-corner cta-reference-corner-left" aria-hidden="true"></div>
+      <div class="cta-reference-corner cta-reference-corner-right" aria-hidden="true"></div>
+      <div class="cta-reference-inner">
+        <div class="cta-reference-copy">
+          <p class="cta-reference-kicker"><span></span>READY TO ELEVATE YOUR BRAND?<span></span></p>
+          <h2>Let&rsquo;s Bring Your Gifting &amp;<br class="cta-title-desktop-break" />Marketing <em>Ideas to Life</em></h2>
+          <p class="cta-reference-lead">Partner with Ryze Marketing for customised corporate gifting,<br class="cta-desktop-only" /> brand promotions, events and exhibitions.</p>
+        </div>
+        <div class="cta-reference-products"><img src="../assets/cta-products.png" alt="Corporate gifting products" /><img class="cta-reference-logo" src="../assets/logo.png" alt="Ryze Marketing logo" /></div>
+        <div class="cta-reference-action"><a class="button" href="./contact.html#contact-form-section">Get in Touch <svg class="button-icon"><use href="#icon-arrow" /></svg></a></div>
+      </div>
+    </section>
+
+    <section class="marquee-strip footer-marquee" aria-label="Corporate gifting solutions">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-gift" /></svg><span>Gifts for Employees</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-handshake" /></svg><span>Gifts for Clients</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-handshake" /></svg><span>Gifts for Partners</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-diamond" /></svg><span>Gifts for Events</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-diamond" /></svg><span>Premium Corporate Gifts</span></div><i></i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-gift" /></svg><span>Gifts for Employees</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-handshake" /></svg><span>Gifts for Clients</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-handshake" /></svg><span>Gifts for Partners</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-diamond" /></svg><span>Gifts for Events</span></div><i></i>
+          <div class="marquee-item"><svg class="marquee-icon"><use href="#icon-diamond" /></svg><span>Premium Corporate Gifts</span></div><i></i>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer reference-footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a class="footer-logo" href="../index.html"><img src="../assets/logo.png" alt="Ryze Marketing" /></a>
+          <h3>Ideas. Experiences. Impact.</h3>
+          <p>A B2B corporate gifting and marketing solutions company, helping businesses build stronger relationships and create meaningful brand experiences.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Our Solutions</h3>
+          <a href="./deatilspage/Personalised%20Inputs.html"><svg class="footer-icon"><use href="#icon-medical" /></svg><span>Gimmicks</span></a>
+          <a href="./deatilspage/Corporate%20Gifting.html"><svg class="footer-icon"><use href="#icon-gift" /></svg><span>Corporate Gifting</span></a>
+          <a href="./deatilspage/Events%20%26%20Exhibitions.html"><svg class="footer-icon"><use href="#icon-calendar" /></svg><span>Events &amp; Exhibitions</span></a>
+          <a href="./deatilspage/Branding%20%26%20Marketing.html"><svg class="footer-icon"><use href="#icon-megaphone" /></svg><span>Branding &amp; Marketing</span></a>
+        </div>
+        <div class="footer-column"><h3>Explore</h3><a href="./product-categories.html"><span class="footer-arrow">›</span><span>Product Categories</span></a><a href="./about.html"><span class="footer-arrow">›</span><span>About Us</span></a><a href="./industries.html"><span class="footer-arrow">›</span><span>Industries We Serve</span></a><a href="./portfolio.html"><span class="footer-arrow">›</span><span>Our Portfolio</span></a><a href="./blog.html"><span class="footer-arrow">›</span><span>Blog</span></a></div>
+        <div class="footer-column portfolio-footer-quick-links">
+          <h3>Quick Links</h3>
+          <a href="./about.html"><span class="footer-arrow">&rsaquo;</span><span>About Us</span></a>
+          <a href="./product-categories.html"><span class="footer-arrow">&rsaquo;</span><span>Our Solutions</span></a>
+          <a href="./industries.html"><span class="footer-arrow">&rsaquo;</span><span>Industries We Serve</span></a>
+          <a href="./portfolio.html"><span class="footer-arrow">&rsaquo;</span><span>Our Portfolio</span></a>
+          <a href="./blog.html"><span class="footer-arrow">&rsaquo;</span><span>Blog</span></a>
+          <a href="./contact.html"><span class="footer-arrow">&rsaquo;</span><span>Contact Us</span></a>
+        </div>
+        <div class="footer-column footer-contact"><h3>Get in Touch</h3><a href="./contact.html#contact-form-section"><svg class="footer-icon"><use href="#icon-pin" /></svg><span>I-202, Vishranti Tulips, Behind Maa Party Plot, Harni, Vadodara-390022</span></a><a href="tel:+919930735797"><svg class="footer-icon"><use href="#icon-phone" /></svg><span>+91-9930735797</span></a><a href="mailto:hello@ryzemarketing.in"><svg class="footer-icon"><use href="#icon-mail" /></svg><span>hello@ryzemarketing.in</span></a></div>
+      </div>
+      <div class="footer-bottom"><div class="container"><span>© <span data-year></span> Ryze Marketing. All rights reserved.</span></div></div>
+    </footer>
+
+    <script src="../script.js?v=20261210-categories-v1"></script>
+    <script>
+      (function () {
+        const grid = document.getElementById('categoriesGrid');
+        if (!grid) return;
+
+        fetch('http://127.0.0.1:8000/api/solutions')
+          .then((res) => res.json())
+          .then((res) => {
+            const defaultSlugs = ['gimmicks', 'corporate-gifting', 'events-exhibitions', 'branding-marketing'];
+            const items = (res.data || []).filter((sol) => !defaultSlugs.includes(sol.slug));
+            let idx = grid.querySelectorAll('.category-card').length;
+            items.forEach((sol) => {
+              idx += 1;
+              const num = String(idx).padStart(2, '0');
+              const card = document.createElement('a');
+              card.className = 'category-card';
+              card.href = './solution-detail.html?slug=' + encodeURIComponent(sol.slug);
+              card.innerHTML = `
+                <div class="category-card-media">
+                  <img src="${sol.image_url}" alt="${sol.title.replace(/"/g, '&quot;')}" loading="lazy" />
+                  <span class="category-card-pill">${num}</span>
+                </div>
+                <div class="category-card-body">
+                  <h3>${sol.title}</h3>
+                  <p>${sol.short_description}</p>
+                  <span class="category-explore-link">Explore Solution &rarr;</span>
+                </div>
+              `;
+              grid.appendChild(card);
+            });
+          })
+          .catch(() => {
+            // Keep static 4 solutions if backend is offline
+          });
+      })();
+    </script>
+  </body>
+</html>
