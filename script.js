@@ -670,29 +670,54 @@ if (enquiryForm && popupFeedback) {
       popupSubmitBtn.innerHTML = 'Submitting...';
     }
 
-    setTimeout(() => {
-      enquiryForm.reset();
-      const pageCategory = document.body.dataset.enquiryCategory || '';
-      if (popupSelect) {
-        popupSelect.value = pageCategory;
-        popupSelect.classList.toggle('selected-active', Boolean(pageCategory));
-      }
-      populateServiceOptions(pageCategory);
-      if (popupSubmitBtn) {
-        popupSubmitBtn.disabled = false;
-        popupSubmitBtn.style.opacity = '1';
-        popupSubmitBtn.innerHTML = '<span>Submit Enquiry</span><svg class="button-icon" aria-hidden="true"><use href="#icon-arrow" /></svg>';
-      }
+    const formData = new FormData(enquiryForm);
+    formData.set('access_key', '5db07ed9-9425-4536-ab2f-690299591459');
+    formData.set('subject', `New Enquiry from ${(document.getElementById('popupName')?.value || 'Visitor').trim()} — Ryze Marketing`);
+    formData.set('from_name', 'Ryze Marketing Website');
+    if (popupSelect && popupSelect.selectedIndex >= 0) {
+      formData.set('requirement', popupSelect.options[popupSelect.selectedIndex].text);
+    }
+    if (popupService && popupService.selectedIndex >= 0 && popupService.value) {
+      formData.set('service', popupService.options[popupService.selectedIndex].text);
+    }
 
-      popupFeedback.className = 'popup-feedback success';
-      popupFeedback.textContent = 'Thank you! Your enquiry has been received. Our team will get back to you shortly.';
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData,
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        if (!data.success) {
+          throw new Error(data.message || 'Submission failed');
+        }
+        enquiryForm.reset();
+        const pageCategory = document.body.dataset.enquiryCategory || '';
+        if (popupSelect) {
+          popupSelect.value = pageCategory;
+          popupSelect.classList.toggle('selected-active', Boolean(pageCategory));
+        }
+        populateServiceOptions(pageCategory);
 
-      setTimeout(() => {
-        closeEnquiryModal();
-        popupFeedback.className = 'popup-feedback';
-        popupFeedback.textContent = '';
-      }, 3000);
-    }, 700);
+        popupFeedback.className = 'popup-feedback success';
+        popupFeedback.textContent = 'Thank you! Your enquiry has been submitted successfully. Our team will get back to you shortly.';
+
+        setTimeout(() => {
+          closeEnquiryModal();
+          popupFeedback.className = 'popup-feedback';
+          popupFeedback.textContent = '';
+        }, 2000);
+      })
+      .catch(() => {
+        popupFeedback.className = 'popup-feedback error';
+        popupFeedback.textContent = 'Something went wrong while sending your enquiry. Please try again.';
+      })
+      .finally(() => {
+        if (popupSubmitBtn) {
+          popupSubmitBtn.disabled = false;
+          popupSubmitBtn.style.opacity = '1';
+          popupSubmitBtn.innerHTML = '<span>Submit Enquiry</span><svg class="button-icon" aria-hidden="true"><use href="#icon-arrow" /></svg>';
+        }
+      });
   });
 
   // Clear errors on input
